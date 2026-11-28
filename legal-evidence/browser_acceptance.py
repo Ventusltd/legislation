@@ -72,6 +72,16 @@ def main():
         expect(page.locator('#source-edition')).to_have_attribute('href', f'https://globalgrid2050.com/uk_renewables_pipeline/{old}/?technology=all&q=9873')
         page.goto(address + '?source_app=pipelinenews&source_release=209901010000')
         expect(page.locator('#source-edition')).to_be_hidden()
+        pending = []
+        page.route(register_url, lambda route: pending.append(route))
+        page.goto(address + f'?source_app=pipelinenews&repd_ref=9873&source_release={new}')
+        expect(page.locator('#context')).to_contain_text(new)
+        expect(page.locator('#pipeline')).to_be_hidden()
+        assert page.locator('#pipeline').get_attribute('href') is None
+        assert len(pending) == 1
+        pending.pop().fulfill(json=registry, headers={'access-control-allow-origin':'*'})
+        expect(page.locator('#pipeline')).to_be_visible()
+        expect(page.locator('#pipeline')).to_have_attribute('href', f'https://globalgrid2050.com/uk_renewables_pipeline/{new}/?technology=all&q=9873')
         page.route(register_url,lambda route: route.abort())
         page.route('**/data/catalogue.json', lambda route: route.fulfill(status=503,body='unavailable'))
         page.goto(address)
@@ -79,6 +89,8 @@ def main():
         expect(page.locator('#count')).to_contain_text(f'{external_count} sources Unavailable: legislation')
         expect(page.locator('#case')).to_contain_text('impact assessment')
         expect(page.locator('#pipeline')).to_have_text('Pipeline News · edition 202611232245')
+        expect(page.locator('#pipeline')).to_be_visible()
+        expect(page.locator('#pipeline')).to_have_attribute('href', f'https://globalgrid2050.com/uk_renewables_pipeline/{old}/')
         assert errors == [], errors
         browser.close()
         server.shutdown()
