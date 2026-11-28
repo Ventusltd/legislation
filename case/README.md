@@ -17,3 +17,5 @@ python case/verify_ia6.py --online
 Omit `--online` for an offline integrity check. The online check compares every byte of the repository copy with the Parliament-hosted PDF and checks both identities against the recorded digests. On 28 November both copies comprised 728,113 bytes and matched. A future mismatch returns an error for review. It never updates the expected digest or replaces the source PDF.
 
 [Parliamentary publications](https://bills.parliament.uk/bills/4319/publications) · [Parliamentary stages](https://bills.parliament.uk/bills/4319/stages) · [Introduced Bill](https://publications.parliament.uk/pa/bills/cbill/59-02/0176/260176.html) · [Consultation response](https://www.gov.uk/government/consultations/electricity-network-infrastructure-consents-land-access-and-rights/outcome/electricity-network-infrastructure-consents-land-access-and-rights-government-response)
+
+The [dated full-read versus selective-read experiment](replay/README.md) uses the fictional scenario to compare retrieval cost and inspect the same missing land-rights evidence. It identifies the upstream project register by reference and edition only.

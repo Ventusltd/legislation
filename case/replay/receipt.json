@@ -1,0 +1,54 @@
+{
+  "retrieved": "2026-11-28",
+  "source": "https://www.legislation.gov.uk/ukpga/1989/29/2024-01-01/data.xml",
+  "source_sha256": "9fccdeb8430d2accbc1299ae24d793270577d1e1efd1bb91eddea2f7f458cccb",
+  "locator": "schedule/4/paragraph/6",
+  "edition": "2024-01-01",
+  "passage_sha256": "6246a910e5cbfc52e8f1b0fa3b1b64cb0fc8c5e808ccdf72c59033516af5b88c",
+  "pointer_only": {
+    "pipeline_news_release": "202611232245",
+    "repd_reference": "12588"
+  },
+  "fictional_case_sha256": "1529585a56354fe11ad3f20e0fc0b3357c6c1102d2fc05d3ca237df6146617d9",
+  "question_sha256": "4fc31dc9081b80dec3015136e551fa6082dc428394728d170a51245b1a4db02c",
+  "result": {
+    "finding": "insufficient_evidence",
+    "missing_for_land_rights": [
+      "assessed licence",
+      "grant",
+      "signed easement"
+    ],
+    "question": [
+      "For the fictional IA6 project, who holds the relevant licence or private land right, for which parcel, activity and effective date?"
+    ],
+    "applicability": "unassessed"
+  },
+  "full_selective_bytes_identical": true,
+  "independent_fixture_outputs_equal": true,
+  "one_time_index_setup": {
+    "wall_ns": 338794215,
+    "cpu_ns": 338798100,
+    "xml_bytes_read": 6041577,
+    "sqlite_bytes": 10584064
+  },
+  "rounds_per_arm": 7,
+  "median_per_query": {
+    "full": {
+      "wall_ns": 101588529,
+      "cpu_ns": 101592127
+    },
+    "selective": {
+      "wall_ns": 1341334,
+      "cpu_ns": 1343113
+    }
+  },
+  "logical_bytes_per_query": {
+    "full_xml": 6041577,
+    "selective_xml": 10195,
+    "additional_fixture_and_question_bytes_each_arm": 6670
+  },
+  "network_bytes_during_offline_replay": 0,
+  "ai_calls_during_offline_replay": 0,
+  "energy_joules": null,
+  "physical_storage_io_bytes": null
+}

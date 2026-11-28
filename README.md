@@ -38,3 +38,5 @@ python case/verify_ia6.py --online
 The first catalogue contains 47 instruments and six separate policy or regulatory references. All 47 original introduction XML responses are available offline. One complete Act as enacted supports offline provision retrieval. The tracker has separate coverage limits for rolling publication windows. Source availability, amendment verification and applicability are recorded independently.
 
 The project’s own material and the official publications have separate rights. Each source record identifies the applicable attribution or terms. [Research and development diary](diary/2026-11-28.md) · [Neural Link coordination](https://github.com/Ventusltd/neural-link-between-agents/issues/104)
+
+The [IA6 selective retrieval experiment](case/replay/README.md) compares one dated provision and one fictional evidence question. Pipeline News REPD 12588 and its source edition are external references only. Both readers recovered the same paragraph and the same missing evidence.
