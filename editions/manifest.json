@@ -1,0 +1,118 @@
+{
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Crown copyright. Source: The National Archives.",
+  "terms": "https://www.legislation.gov.uk/copyright",
+  "snapshots": [
+    {
+      "sha256": "98f294198d6dd9c8f4c92ecde1be1e739934a9937702b07651a7402ea00dc612",
+      "bytes": 41355,
+      "retrieved": "2026-11-28",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6/enacted/data.xml",
+      "projection": {
+        "provision": "/ukpga/1989/29/schedule/4/paragraph/6",
+        "edition": "enacted",
+        "url": "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6/enacted",
+        "sha256": "98f294198d6dd9c8f4c92ecde1be1e739934a9937702b07651a7402ea00dc612",
+        "text_blocks": [
+          "b155b3d2f15e107f9b9841e4efdb77640debf03260e812db4936a7a186ab48c0",
+          "21c2a6b521fa11df18ec7437209643695ab34efd65dd76d1d611607d1ba75c8a",
+          "96c518974a08688a91318533c808c21989076d610146549d6ec4b62ebc8b2c00",
+          "1fe768c43ab57bb449c65a75a85aabf8f5b5cd642feda2626d9ffa611c0a5d7e",
+          "2b9324b04b67f590fa573af5705d8c90026eb16ddc780a4de346aede3a0860df",
+          "6ba2d36cc384ca20bfa461f7b5a7e2047cdc6805aa28a90babc28e52301107ca",
+          "aaf8c123fca0861bea6b5122ff0117e702974b463686b9c50a71ecab3a3cdd95",
+          "2058e3a9e755db142e10c298598f2e9c28ce2a9308f4b78687f6b5e68b9a2381",
+          "b5a48ff0200f61c26a7234272bb7815e5ae9f04ec3312b3700ed0f4923c46209",
+          "620fac6098d116e0cce5d65e74980d9dc0c7ee72143b5cfc823a16f1d3cdcf19",
+          "c57ef3bc76d121a62eb63867bda36b9551d6105437ba1580716f94079c5958e0",
+          "12a4a9b1e8b422ead2396783cd7cab9ba883a0dde10f4f5ee5e95e306a69fc00",
+          "fe136cbb91a31437d6de7e34aed33bf3acb887a0e8f3c10582f121df9ab1ffe9",
+          "e1471c60ce5ab0f50e84bb1c816f93c248aa2272f14c2855260a1edac8a73acb",
+          "8cc3c09350417c40e4e75a65bb822896939dd08674726d67b75acbc4385d2185",
+          "8343f9dfd8904ff0e9cbe11366ab2896cc9552fdc90121bb015facbf9ab24ead",
+          "6386c39d9ca81daab4f784c285fb82044bb172cdfd559ee62ee71b92136c5252",
+          "137158d5cd518d5535bd3bf7057a68470022f3368cf72f03043606a0c9c31e04",
+          "20e8cb8fd9d8d0da36fb1e1bd01490d4b1c05acbbd98e03b622500916246cde4",
+          "9b598d6769727181e5c9c9882c00d16b18be6c28eaa61c5ebdf2f15f22823ba4",
+          "aaba68cbc400cc02c9844e8cbb86b6b84a296cd593a62d74840ad06c08e279a0",
+          "ca945cb62c93ff8843fd44b750b34acb8e558114a3de983b5cc9a2fd767ca4ee",
+          "bd31a9e53e509bd1e308f493d977e92df25b603c1d3ad1debbd8319675dc5a51"
+        ]
+      }
+    },
+    {
+      "sha256": "1df161dd7ac16852c1f8e0cf87ef72019bc9b36e25094aebf9271021d0f54ce8",
+      "bytes": 47413,
+      "retrieved": "2026-11-28",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6/2020-01-01/data.xml",
+      "projection": {
+        "provision": "/ukpga/1989/29/schedule/4/paragraph/6",
+        "edition": "2020-01-01",
+        "url": "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6/2020-01-01",
+        "sha256": "1df161dd7ac16852c1f8e0cf87ef72019bc9b36e25094aebf9271021d0f54ce8",
+        "text_blocks": [
+          "b155b3d2f15e107f9b9841e4efdb77640debf03260e812db4936a7a186ab48c0",
+          "21c2a6b521fa11df18ec7437209643695ab34efd65dd76d1d611607d1ba75c8a",
+          "96c518974a08688a91318533c808c21989076d610146549d6ec4b62ebc8b2c00",
+          "1fe768c43ab57bb449c65a75a85aabf8f5b5cd642feda2626d9ffa611c0a5d7e",
+          "2b9324b04b67f590fa573af5705d8c90026eb16ddc780a4de346aede3a0860df",
+          "6ba2d36cc384ca20bfa461f7b5a7e2047cdc6805aa28a90babc28e52301107ca",
+          "aaf8c123fca0861bea6b5122ff0117e702974b463686b9c50a71ecab3a3cdd95",
+          "2058e3a9e755db142e10c298598f2e9c28ce2a9308f4b78687f6b5e68b9a2381",
+          "b5a48ff0200f61c26a7234272bb7815e5ae9f04ec3312b3700ed0f4923c46209",
+          "620fac6098d116e0cce5d65e74980d9dc0c7ee72143b5cfc823a16f1d3cdcf19",
+          "c57ef3bc76d121a62eb63867bda36b9551d6105437ba1580716f94079c5958e0",
+          "12a4a9b1e8b422ead2396783cd7cab9ba883a0dde10f4f5ee5e95e306a69fc00",
+          "fe136cbb91a31437d6de7e34aed33bf3acb887a0e8f3c10582f121df9ab1ffe9",
+          "e1471c60ce5ab0f50e84bb1c816f93c248aa2272f14c2855260a1edac8a73acb",
+          "8cc3c09350417c40e4e75a65bb822896939dd08674726d67b75acbc4385d2185",
+          "8343f9dfd8904ff0e9cbe11366ab2896cc9552fdc90121bb015facbf9ab24ead",
+          "6386c39d9ca81daab4f784c285fb82044bb172cdfd559ee62ee71b92136c5252",
+          "137158d5cd518d5535bd3bf7057a68470022f3368cf72f03043606a0c9c31e04",
+          "20e8cb8fd9d8d0da36fb1e1bd01490d4b1c05acbbd98e03b622500916246cde4",
+          "9b598d6769727181e5c9c9882c00d16b18be6c28eaa61c5ebdf2f15f22823ba4",
+          "aaba68cbc400cc02c9844e8cbb86b6b84a296cd593a62d74840ad06c08e279a0",
+          "ca945cb62c93ff8843fd44b750b34acb8e558114a3de983b5cc9a2fd767ca4ee",
+          "bd31a9e53e509bd1e308f493d977e92df25b603c1d3ad1debbd8319675dc5a51"
+        ]
+      }
+    },
+    {
+      "sha256": "e9c7b5935a7ec3ec738a9ba2a77a98a07cfa011d0d486b5d9d87576631d0d4e7",
+      "bytes": 50921,
+      "retrieved": "2026-11-28",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6/2024-01-01/data.xml",
+      "projection": {
+        "provision": "/ukpga/1989/29/schedule/4/paragraph/6",
+        "edition": "2024-01-01",
+        "url": "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6/2024-01-01",
+        "sha256": "e9c7b5935a7ec3ec738a9ba2a77a98a07cfa011d0d486b5d9d87576631d0d4e7",
+        "text_blocks": [
+          "b155b3d2f15e107f9b9841e4efdb77640debf03260e812db4936a7a186ab48c0",
+          "0258471e23fa6b6284790d3a800cd21ae467729e82cff39cc1abcf33a52f2bd4",
+          "96c518974a08688a91318533c808c21989076d610146549d6ec4b62ebc8b2c00",
+          "1fe768c43ab57bb449c65a75a85aabf8f5b5cd642feda2626d9ffa611c0a5d7e",
+          "2b9324b04b67f590fa573af5705d8c90026eb16ddc780a4de346aede3a0860df",
+          "9350af371157764a68e3e5609968a8b82fbe0d84581285feca10a3d9d03b6c17",
+          "aaf8c123fca0861bea6b5122ff0117e702974b463686b9c50a71ecab3a3cdd95",
+          "2058e3a9e755db142e10c298598f2e9c28ce2a9308f4b78687f6b5e68b9a2381",
+          "b5a48ff0200f61c26a7234272bb7815e5ae9f04ec3312b3700ed0f4923c46209",
+          "620fac6098d116e0cce5d65e74980d9dc0c7ee72143b5cfc823a16f1d3cdcf19",
+          "c57ef3bc76d121a62eb63867bda36b9551d6105437ba1580716f94079c5958e0",
+          "12a4a9b1e8b422ead2396783cd7cab9ba883a0dde10f4f5ee5e95e306a69fc00",
+          "fe136cbb91a31437d6de7e34aed33bf3acb887a0e8f3c10582f121df9ab1ffe9",
+          "e1471c60ce5ab0f50e84bb1c816f93c248aa2272f14c2855260a1edac8a73acb",
+          "8cc3c09350417c40e4e75a65bb822896939dd08674726d67b75acbc4385d2185",
+          "8343f9dfd8904ff0e9cbe11366ab2896cc9552fdc90121bb015facbf9ab24ead",
+          "6386c39d9ca81daab4f784c285fb82044bb172cdfd559ee62ee71b92136c5252",
+          "137158d5cd518d5535bd3bf7057a68470022f3368cf72f03043606a0c9c31e04",
+          "20e8cb8fd9d8d0da36fb1e1bd01490d4b1c05acbbd98e03b622500916246cde4",
+          "9b598d6769727181e5c9c9882c00d16b18be6c28eaa61c5ebdf2f15f22823ba4",
+          "aaba68cbc400cc02c9844e8cbb86b6b84a296cd593a62d74840ad06c08e279a0",
+          "ca945cb62c93ff8843fd44b750b34acb8e558114a3de983b5cc9a2fd767ca4ee",
+          "6850b55a9c628bd171254d7f65955619120f36f5efaf8f491b4eaa955530481e",
+          "bd31a9e53e509bd1e308f493d977e92df25b603c1d3ad1debbd8319675dc5a51"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "case:gb:eib-2026:ia6",
+  "research_date": "2026-11-28",
+  "document": {
+    "title": "Electricity network infrastructure: consents, land access and rights",
+    "type": "final-stage impact assessment",
+    "author": "Department for Energy Security and Net Zero",
+    "identity": "DESNZ025(F)-25-ESN",
+    "rpc_reference": "RPC-DESNZ-25060-IA(1)",
+    "assessment_date": "2026-11-02",
+    "publication_date": "2026-11-04",
+    "pages": 79,
+    "repository_file": "IA6Electricitynetworkinfrastructure-consentslandaccessandrights.pdf",
+    "repository_commit": "f253ca8616bdd2d65bdc74a1ab25c71ec473d6b6",
+    "git_blob_sha1": "dc8b3cf8867e0c7636851830e87cdbc265d6f28b",
+    "sha256": "51fd67a954b5aaf1d10420cf0906b97e4d0f9c63068a2e788b1ba938a3b9123d",
+    "bytes": 728113,
+    "url": "https://publications.parliament.uk/pa/bills/cbill/59-02/0176/IA6Electricitynetworkinfrastructure-consentslandaccessandrights.pdf",
+    "identity_check": "Fetched both copies independently, compared all bytes and verified both digests. The files are identical.",
+    "licensing": "Reference and digest only in this assembly. Existing repository PDF retains its source rights."
+  },
+  "bill": {
+    "title": "Energy Independence Bill",
+    "id": "parliament-bill:4319",
+    "version": "Commons Bill 176, session 2026–27, as introduced",
+    "completed_stage": "Commons first reading 2026-11-04",
+    "next_stage": "Commons second reading scheduled 2026-12-03",
+    "status": "proposed",
+    "assent_date": null,
+    "commencement_date": null,
+    "text": "https://publications.parliament.uk/pa/bills/cbill/59-02/0176/260176.html",
+    "stages": "https://bills.parliament.uk/bills/4319/stages",
+    "official_publications": "https://bills.parliament.uk/bills/4319/publications",
+    "notes": "https://publications.parliament.uk/pa/bills/cbill/59-02/0176/en/260176en.pdf"
+  },
+  "policy": {
+    "consultation": "https://www.gov.uk/government/consultations/electricity-network-infrastructure-consents-land-access-and-rights",
+    "response": "https://www.gov.uk/government/consultations/electricity-network-infrastructure-consents-land-access-and-rights/outcome/electricity-network-infrastructure-consents-land-access-and-rights-government-response",
+    "relationship": "policy background; the consultation package includes reforms outside the introduced Bill"
+  },
+  "appraisal": {
+    "source_pages": [18, 38, 59],
+    "metric": "forecast net present social value for monetised measures",
+    "unit": "GBP million",
+    "low": 0.3,
+    "central": 2.5,
+    "high": 4.6,
+    "years": 10,
+    "discount_rate_percent": 3.5,
+    "base_year": 2025,
+    "limitation": "DESNZ sensitivity range for a subset of impacts. Compensation transfers and several unquantified impacts are excluded. It does not measure savings for an individual project."
+  },
+  "comparisons": [
+    {
+      "topic": "Overhead lines",
+      "baseline": ["https://www.legislation.gov.uk/ukpga/1989/29/section/37", "https://www.legislation.gov.uk/ukpga/1989/29/schedule/8"],
+      "baseline_scope": "Section 37 requires consent subject to exceptions. Check the line, territory and applicable exemption.",
+      "introduced_clause": 136,
+      "proposed_change": "Change exemption and objection procedures. Transitional treatment depends on territory-specific regulations.",
+      "evidence": "Bill 176 EN paragraphs 478–481"
+    },
+    {
+      "topic": "Necessary wayleaves",
+      "baseline": ["https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6", "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/8"],
+      "baseline_scope": "A qualifying licence holder may apply under conditions. A notice to remove can trigger a three-month period to act.",
+      "introduced_clause": 137,
+      "proposed_change": "Extend the relevant notice-to-remove response period to six months and change application procedures.",
+      "evidence": "Bill 176 EN paragraphs 482–489"
+    },
+    {
+      "topic": "Private street works",
+      "baseline": ["https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/1", "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/2"],
+      "baseline_scope": "Private streets and roads serving adjoining premises carry specific consent requirements and emergency exceptions.",
+      "introduced_clause": 138,
+      "proposed_change": "Remove specified prior consent requirements for licence holders. Notice, reinstatement and compensation safeguards remain relevant.",
+      "evidence": "Bill 176 EN paragraphs 490–493"
+    },
+    {
+      "topic": "Access to install new apparatus",
+      "baseline": ["https://www.legislation.gov.uk/ukpga/1989/29/schedule/6/paragraph/9"],
+      "baseline_scope": "The distributor's existing entry power turns on lawfully installed apparatus and the statutory purpose.",
+      "introduced_clause": 139,
+      "proposed_change": "Extend specified powers to transmission licence holders. Proposed third-party access for new installation requires lawful host-site rights and notice.",
+      "evidence": "Bill 176 EN paragraphs 494–499"
+    },
+    {
+      "topic": "Vegetation management",
+      "baseline": ["https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/9"],
+      "baseline_scope": "The existing procedure governs trees that interfere, or may interfere, with overhead electric lines.",
+      "introduced_clause": 140,
+      "proposed_change": "Introduce powers of entry for specified safety work with notice and limits on cutting.",
+      "evidence": "Bill 176 EN paragraphs 500 onward"
+    }
+  ],
+  "synthetic_example": {
+    "actor": "Unlicensed solar developer",
+    "facts": ["An English project is close to an overhead line.", "No signed easement, assessed licence, grant, connection offer or capacity study is supplied."],
+    "result": "insufficient_evidence",
+    "unknowns": ["right to enter", "right to install", "planning consent", "connection entitlement", "usable capacity"],
+    "reason": "The actor's licence status, site rights and applicable regime require separate evidence. The Bill's proposed extensions cannot supply permission."
+  },
+  "application_limits": ["Check provision-level commencement, geographical application, amendments and transitional exceptions on the enquiry date.", "Review actual title, licence and works. This comparison cannot determine individual rights."]
+}

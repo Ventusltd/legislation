@@ -1,0 +1,199 @@
+[
+  {
+    "authority": "The National Archives",
+    "source_url": "https://www.legislation.gov.uk",
+    "document_classes": [
+      "legislation",
+      "editorial annotations",
+      "impact assessments"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.legislation.gov.uk"
+  },
+  {
+    "authority": "UK Parliament",
+    "source_url": "https://bills.parliament.uk",
+    "document_classes": [
+      "bill",
+      "parliamentary stage",
+      "explanatory notes"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://bills.parliament.uk"
+  },
+  {
+    "authority": "Department for Energy Security and Net Zero",
+    "source_url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero",
+    "document_classes": [
+      "policy",
+      "consultation",
+      "impact assessment"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero"
+  },
+  {
+    "authority": "HM Treasury",
+    "source_url": "https://www.gov.uk/government/organisations/hm-treasury",
+    "document_classes": [
+      "tax policy",
+      "appraisal guidance"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.gov.uk/government/organisations/hm-treasury"
+  },
+  {
+    "authority": "Ofgem",
+    "source_url": "https://www.ofgem.gov.uk",
+    "document_classes": [
+      "regulatory decision",
+      "licence",
+      "consultation"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.ofgem.gov.uk"
+  },
+  {
+    "authority": "Planning Inspectorate",
+    "source_url": "https://www.gov.uk/government/organisations/planning-inspectorate",
+    "document_classes": [
+      "examination",
+      "planning decision"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.gov.uk/government/organisations/planning-inspectorate"
+  },
+  {
+    "authority": "Environment Agency",
+    "source_url": "https://www.gov.uk/government/organisations/environment-agency",
+    "document_classes": [
+      "environmental permit",
+      "regulatory guidance"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.gov.uk/government/organisations/environment-agency"
+  },
+  {
+    "authority": "Health and Safety Executive",
+    "source_url": "https://www.hse.gov.uk",
+    "document_classes": [
+      "technical guidance",
+      "approved code of practice"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": null,
+    "availability_check": "HTTP Error 403: Forbidden"
+  },
+  {
+    "authority": "Competition and Markets Authority",
+    "source_url": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+    "document_classes": [
+      "competition decision",
+      "subsidy advice"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.gov.uk/government/organisations/competition-and-markets-authority"
+  },
+  {
+    "authority": "Scottish Government",
+    "source_url": "https://www.gov.scot",
+    "document_classes": [
+      "devolved policy",
+      "consultation",
+      "planning decision"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.gov.scot"
+  },
+  {
+    "authority": "Welsh Government",
+    "source_url": "https://www.gov.wales",
+    "document_classes": [
+      "devolved policy",
+      "consultation",
+      "planning decision"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.gov.wales"
+  },
+  {
+    "authority": "Northern Ireland Department for the Economy",
+    "source_url": "https://www.economy-ni.gov.uk",
+    "document_classes": [
+      "energy policy",
+      "consultation"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.economy-ni.gov.uk"
+  },
+  {
+    "authority": "Northern Ireland Department for Infrastructure",
+    "source_url": "https://www.infrastructure-ni.gov.uk",
+    "document_classes": [
+      "planning policy",
+      "consultation"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.infrastructure-ni.gov.uk"
+  },
+  {
+    "authority": "Utility Regulator Northern Ireland",
+    "source_url": "https://www.uregni.gov.uk",
+    "document_classes": [
+      "regulatory decision",
+      "licence"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.uregni.gov.uk"
+  },
+  {
+    "authority": "Department for Science Innovation and Technology",
+    "source_url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology",
+    "document_classes": [
+      "data centres",
+      "telecommunications policy"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": "2026-11-28",
+    "http_status": 200,
+    "observed_url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
+  },
+  {
+    "authority": "National Energy System Operator",
+    "source_url": "https://www.neso.energy",
+    "document_classes": [
+      "system operator publication",
+      "charging methodology",
+      "industry code"
+    ],
+    "rights_policy": "Check item-specific reuse terms. Store reference only unless reproduction is authorised.",
+    "verified_date": null,
+    "availability_check": "HTTP Error 403: Forbidden"
+  }
+]

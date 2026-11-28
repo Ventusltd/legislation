@@ -1,0 +1,92 @@
+[
+  {
+    "document_class": "regulatory_framework",
+    "title": "Ofgem energy codes",
+    "source_url": "https://www.ofgem.gov.uk/energy-regulation/how-we-regulate/energy-codes",
+    "subjects": [
+      "network charging",
+      "electricity markets",
+      "grid connections"
+    ],
+    "legal_effect": "unassessed",
+    "rights": "reference only",
+    "official_page_title": "Energy codes | Ofgem",
+    "retrieval_date": "2026-11-28",
+    "html_sha256": "65357c7a52d024ddc783bb7aa876c0e33a2a09d2f115dd9f568583f2ef87ae2f",
+    "html_bytes": 211912
+  },
+  {
+    "document_class": "draft_policy",
+    "title": "Draft National Policy Statement for Data Centres",
+    "source_url": "https://www.gov.uk/government/publications/draft-national-policy-statement-for-data-centres",
+    "subjects": [
+      "data centre planning",
+      "electricity demand"
+    ],
+    "legal_effect": "unassessed",
+    "rights": "reference only",
+    "official_page_title": "Draft National Policy Statement for Data Centres - GOV.UK",
+    "retrieval_date": "2026-11-28",
+    "html_sha256": "5e3e5d7b16a3c9aa4b668207f3224a7c2aaa29b861f7f40a4a5e467930a3dc26",
+    "html_bytes": 75058
+  },
+  {
+    "document_class": "consultation",
+    "title": "Draft National Policy Statement for Data Centres consultation",
+    "source_url": "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres",
+    "subjects": [
+      "data centre planning"
+    ],
+    "legal_effect": "unassessed",
+    "rights": "reference only",
+    "official_page_title": "Draft National Policy Statement for Data Centres - GOV.UK",
+    "retrieval_date": "2026-11-28",
+    "html_sha256": "b38612a944e208d17e8de875b50bdb9df3775e7147047391d8984f78a9e24f30",
+    "html_bytes": 85274
+  },
+  {
+    "document_class": "policy_commitment",
+    "title": "Data Centre Covenant",
+    "source_url": "https://www.gov.uk/government/publications/data-centre-covenant",
+    "subjects": [
+      "data centre electricity demand",
+      "grid connections"
+    ],
+    "legal_effect": "unassessed",
+    "rights": "reference only",
+    "official_page_title": "Data Centre Covenant - GOV.UK",
+    "retrieval_date": "2026-11-28",
+    "html_sha256": "fddf1d46dc04507eea7c7f3d79b0d05a60cefaa31753cbf29dab12ff19c50996",
+    "html_bytes": 66599
+  },
+  {
+    "document_class": "parliamentary_research",
+    "title": "Data centres: planning policy, sustainability, and resilience",
+    "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10315/",
+    "subjects": [
+      "data centre electricity demand",
+      "planning policy"
+    ],
+    "legal_effect": "unassessed",
+    "rights": "reference only",
+    "official_page_title": "Data centres: planning policy, sustainability, and resilience - House of Commons Library",
+    "retrieval_date": "2026-11-28",
+    "html_sha256": "1c9a8b0211edb39fe334badd4744a0bd4730e928a265b53a23d19689a0f2c0d3",
+    "html_bytes": 80068
+  },
+  {
+    "document_class": "consultation_response",
+    "title": "Electricity network infrastructure consents, land access and rights: government response",
+    "source_url": "https://www.gov.uk/government/consultations/electricity-network-infrastructure-consents-land-access-and-rights/outcome/electricity-network-infrastructure-consents-land-access-and-rights-government-response",
+    "subjects": [
+      "necessary wayleaves",
+      "land access"
+    ],
+    "legal_effect": "unassessed",
+    "rights": "reference only",
+    "official_page_title": "Electricity network infrastructure: consents, land access and rights - government response - GOV.UK",
+    "retrieval_date": "2026-11-28",
+    "html_sha256": "381df187b502f92a9243297eebf03ec53ef910ad54bab4972dedb6b9c59be5e1",
+    "html_bytes": 731705
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "schema": "ventus.legal-evidence.v1",
+  "claim": {
+    "result": "unresolved",
+    "open_questions": [
+      "For the fictional IA6 project, who holds the relevant licence or private land right, for which parcel, activity and effective date?"
+    ]
+  },
+  "evidence": {}
+}

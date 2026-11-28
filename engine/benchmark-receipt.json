@@ -1,0 +1,35 @@
+{
+  "receipt": {
+    "instrument": "ukpga/1989/29",
+    "version": "enacted",
+    "locator": "schedule/4/paragraph/6",
+    "document_url": "https://www.legislation.gov.uk/ukpga/1989/29/enacted/data.xml",
+    "provision_url": "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6/enacted",
+    "document_sha256": "24c7ab3c6fe208103c7a902679ffaf2735aa9fe8a0cb3c64b26ae27b8f1c1711",
+    "provision_sha256": "f2943d1bac4a6f77dfbc638f562bcf8cafebf06efc0ed4b31319f07718467b0a",
+    "retrieved_dates": [
+      "2026-11-28"
+    ],
+    "byte_offset": 754390,
+    "logical_bytes": 9221,
+    "applicability": "unassessed"
+  },
+  "source_bytes": 1396898,
+  "provision_count": 2561,
+  "sqlite_bytes": 3489792,
+  "full_reparse": {
+    "cpu_ns": 59067834,
+    "python_peak_allocated_bytes": 2500347
+  },
+  "build": {
+    "cpu_ns": 549750995,
+    "python_peak_allocated_bytes": 4823183
+  },
+  "selective": {
+    "cpu_ns": 560996,
+    "python_peak_allocated_bytes": 12074
+  },
+  "comparison": "byte-identical to full scan and checked-in excerpt",
+  "network_bytes_during_benchmark": 0,
+  "ai_calls_during_benchmark": 0
+}

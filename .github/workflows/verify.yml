@@ -12,3 +12,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/verify.py
+      - run: python data/verify_catalogue.py
+      - name: Replay the bundled Act and recover a single paragraph
+        shell: bash
+        run: |
+          db="$RUNNER_TEMP/legislation.sqlite"
+          digest=$(python engine/legal.py bootstrap "$db")
+          python engine/legal.py get "$db" "$digest" schedule/4/paragraph/6 --xml > "$RUNNER_TEMP/paragraph.xml"
+          cmp "$RUNNER_TEMP/paragraph.xml" engine/wayleave-enacted.fragment.xml
+      - run: node protections/screen.mjs .cvaa/contracts/legal-evidence.json protections/fixtures

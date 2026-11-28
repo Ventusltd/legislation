@@ -1,0 +1,107 @@
+{
+  "final_listing_sha256": {
+    "competition-decisions": "41e683f9b75730e29c7cfa637ef82e158eb2f8970f8321b596a36b87a48d76e9",
+    "desnz": "eef05b6152f787491b1bc06bf90c24089598338bc96adec0acb3032b56c614b9",
+    "environment-agency": "9ec8072004b0330180f0915ef51aaeea207de84faa3e9e143ac6128e04a899a5",
+    "planning-inspectorate": "2e5880170076cc8597d4e3d952d38816740bf5d3424817a2583e58a27677119c",
+    "statute-effects": "5d99e91f01d643d14f9eff919995b8402a75313cc997ec157edd78c57d8f3a50",
+    "statute-publications": "06cd5149ca24b154ccd241006aef09e20781a1ae5bfad49394c413eaf082d384"
+  },
+  "fixture_status": "7 local offline tests passed",
+  "note": "First run exposed Atom bilingual XHTML-title handling. Second run used the corrected parser and previous source checkpoints.",
+  "object_count": 202,
+  "observation_type": "local official listings smoke test",
+  "request_output": "Python urllib collector",
+  "runs": [
+    {
+      "observed_at": "2026-11-28T00:11:56.670683+00:00",
+      "raw_receipt_sha256": "13634c783f482d34fbd03b188fb7019f3052e0ed375521113561cff5a42d0b26",
+      "sources": {
+        "competition-decisions": {
+          "initial": true,
+          "listed": 50,
+          "listing_sha256": "41e683f9b75730e29c7cfa637ef82e158eb2f8970f8321b596a36b87a48d76e9",
+          "relevant": 50,
+          "response_bytes": 21774,
+          "state": "observed",
+          "window_gap_possible": false
+        },
+        "desnz": {
+          "initial": true,
+          "listed": 50,
+          "listing_sha256": "eef05b6152f787491b1bc06bf90c24089598338bc96adec0acb3032b56c614b9",
+          "relevant": 50,
+          "response_bytes": 20591,
+          "state": "observed",
+          "window_gap_possible": false
+        },
+        "environment-agency": {
+          "initial": true,
+          "listed": 50,
+          "listing_sha256": "9ec8072004b0330180f0915ef51aaeea207de84faa3e9e143ac6128e04a899a5",
+          "relevant": 50,
+          "response_bytes": 22211,
+          "state": "observed",
+          "window_gap_possible": false
+        },
+        "planning-inspectorate": {
+          "initial": true,
+          "listed": 50,
+          "listing_sha256": "2e5880170076cc8597d4e3d952d38816740bf5d3424817a2583e58a27677119c",
+          "relevant": 50,
+          "response_bytes": 24722,
+          "state": "observed",
+          "window_gap_possible": false
+        },
+        "statute-effects": {
+          "error": "missing Atom id or title",
+          "state": "failed"
+        },
+        "statute-publications": {
+          "error": "missing Atom id or title",
+          "state": "failed"
+        }
+      }
+    },
+    {
+      "observed_at": "2026-11-28T00:13:35.096899+00:00",
+      "raw_receipt_sha256": "a1948c2ed1fc1e51d8901a0208ce282cabce62cb970850afb52a5449be76610e",
+      "sources": {
+        "competition-decisions": {
+          "response_bytes": 21774,
+          "state": "same_digest"
+        },
+        "desnz": {
+          "response_bytes": 20591,
+          "state": "same_digest"
+        },
+        "environment-agency": {
+          "response_bytes": 22211,
+          "state": "same_digest"
+        },
+        "planning-inspectorate": {
+          "response_bytes": 24722,
+          "state": "same_digest"
+        },
+        "statute-effects": {
+          "initial": true,
+          "listed": 20,
+          "listing_sha256": "5d99e91f01d643d14f9eff919995b8402a75313cc997ec157edd78c57d8f3a50",
+          "relevant": 1,
+          "response_bytes": 14206,
+          "state": "observed",
+          "window_gap_possible": false
+        },
+        "statute-publications": {
+          "initial": true,
+          "listed": 20,
+          "listing_sha256": "06cd5149ca24b154ccd241006aef09e20781a1ae5bfad49394c413eaf082d384",
+          "relevant": 1,
+          "response_bytes": 83252,
+          "state": "observed",
+          "window_gap_possible": false
+        }
+      }
+    }
+  ]
+}

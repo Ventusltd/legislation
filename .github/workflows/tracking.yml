@@ -1,0 +1,71 @@
+name: Legislative listing monitor
+on:
+  schedule:
+    - cron: '37 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tracking/**'
+      - '.github/workflows/tracking.yml'
+  pull_request:
+    paths:
+      - 'tracking/**'
+      - '.github/workflows/tracking.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tracking -p 'test_*.py' -v
+
+  monitor:
+    needs: fixtures
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    concurrency:
+      group: legislative-tracking-history
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open the tracking journal
+        shell: bash
+        run: |
+          set -euo pipefail
+          journal="$RUNNER_TEMP/legislative-journal"
+          branch=tracking-history
+          existing=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [[ -n "$existing" ]]; then
+            git fetch --depth=1 origin "refs/heads/$branch"
+            git worktree add --detach "$journal" FETCH_HEAD
+          else
+            git worktree add --orphan -b "$branch" "$journal"
+          fi
+          echo "JOURNAL=$journal" >> "$GITHUB_ENV"
+      - name: Fetch official listings
+        id: observe
+        continue-on-error: true
+        run: python3 tracking/track.py "$JOURNAL"
+      - name: Commit observations and source failures
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$JOURNAL"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git -c user.name='Legislative monitor' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Record legislative listing observations ($GITHUB_RUN_ID)"
+            git push origin HEAD:refs/heads/tracking-history
+          fi
+      - name: Surface source failures
+        if: steps.observe.outcome == 'failure'
+        run: exit 1

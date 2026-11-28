@@ -1,0 +1,65 @@
+[
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/seed-data/blob/dc090ecd3b9b51a2df2589bf0779415bb4f607c8/11_LEGAL_ECONOMIC_INFRASTRUCTURE_SEEDS.md",
+    "relation": "specifies_candidate",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "e83760f97e7af5929ad2d58e8596947b9406593b"
+  },
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/vedic-/blob/4829fbe3f648db089324cba24e41a76d481e798c/docs/LEGAL-ECONOMIC-INFRASTRUCTURE-VEDAS.md",
+    "relation": "proposes_command",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "e83760f97e7af5929ad2d58e8596947b9406593b"
+  },
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/cvaa/blob/e76cd6cf89fd475e6fb291b399af10289b3ee8c3/studies/20261127-legal-economic-seed-regression-contract.md",
+    "relation": "proposes_protection",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "70725d4b3200c9cb1e6b0c899c21e66ff6e1db65"
+  },
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/cosmic/blob/68a1721ee01a0829255744300f3abdb1343fd3e2/docs/LEGAL_ECONOMIC_SEED_ADDRESSING.md",
+    "relation": "describes_selective_addressing",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "2a808e8e622d2bf8a47c0b6cb39a3a4ada30d8b3"
+  },
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/gridatlas/blob/eac665a52e79f8dd426dd30f2d0880a47e45e4a2/docs/LEGAL_ECONOMIC_INFRASTRUCTURE_SEEDS.md",
+    "relation": "defines_geographic_evidence_boundary",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "e0391c34843e1112138205049d9874477104f8fd"
+  },
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/spiders/blob/b9a35ac6769a119f31655006cbef10ed9f4e8519/docs/LEGAL_ECONOMIC_SEED_LINKS.md",
+    "relation": "indexes_documentary_links",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "f9bb4bf0127dcd46ec80de4b3f4dd750f381b02f"
+  },
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/neural-link-between-agents/blob/e6c131280062128eeaf356a8bbf986be4b34c4c1/SESSIONS/2026-11-27-LEGAL-ECONOMIC-INFRASTRUCTURE-SEEDS.md",
+    "relation": "records_research",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "e83760f97e7af5929ad2d58e8596947b9406593b"
+  },
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/stars/blob/4c49965b26c277679f4a6819995bc71f32463595/README.md",
+    "relation": "describes_permanent_code_identity",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "50f9f3ff6c144abaafa42b20a963f80dcef1918e"
+  },
+  {
+    "source": "legislation/contracts",
+    "target": "https://github.com/Ventusltd/kuiper-belt/blob/0d5ec945b87b6730e4390beefa8072ff01d63504/README.md",
+    "relation": "describes_evidence_keys",
+    "edge_class": "documentary_reference",
+    "source_git_blob": "60a4dbd8fc187ae9bec93d998deeeab762abf23e"
+  }
+]

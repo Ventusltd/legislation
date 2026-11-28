@@ -1,0 +1,96 @@
+{
+  "scope": "fictional civilian screening",
+  "project": "fictional project alpha",
+  "asset_class": "solar generation",
+  "territory": "fictional territory A",
+  "as_of": "2026-11-28",
+  "evidence": [
+    {
+      "project": "fictional project alpha",
+      "asset_class": "solar generation",
+      "territory": "fictional territory A",
+      "kind": "nearby_map_feature",
+      "gate": "geographic_proximity",
+      "state": "satisfied",
+      "source": "fixture:geographic_proximity",
+      "basis": "assumed_baseline",
+      "from": "2026-01-01",
+      "through": "2026-12-31"
+    },
+    {
+      "project": "fictional project alpha",
+      "asset_class": "solar generation",
+      "territory": "fictional territory A",
+      "kind": "planning_decision",
+      "gate": "planning",
+      "state": "satisfied",
+      "source": "fixture:planning",
+      "basis": "assumed_baseline",
+      "from": "2026-01-01",
+      "through": "2026-12-31"
+    },
+    {
+      "project": "fictional project alpha",
+      "asset_class": "solar generation",
+      "territory": "fictional territory A",
+      "kind": "land_agreement",
+      "gate": "land",
+      "state": "unknown",
+      "source": "fixture:land",
+      "basis": "assumed_baseline",
+      "from": "2026-01-01",
+      "through": "2026-12-31"
+    },
+    {
+      "project": "fictional project alpha",
+      "asset_class": "solar generation",
+      "territory": "fictional territory A",
+      "kind": "engineering_record",
+      "gate": "physical_connectivity",
+      "state": "satisfied",
+      "source": "fixture:physical_connectivity",
+      "basis": "assumed_baseline",
+      "from": "2026-01-01",
+      "through": "2026-12-31"
+    },
+    {
+      "project": "fictional project alpha",
+      "asset_class": "solar generation",
+      "territory": "fictional territory A",
+      "kind": "connection_contract",
+      "gate": "commercial_agreement",
+      "state": "satisfied",
+      "source": "fixture:commercial_agreement",
+      "basis": "assumed_baseline",
+      "from": "2026-01-01",
+      "through": "2026-12-31"
+    },
+    {
+      "project": "fictional project alpha",
+      "asset_class": "solar generation",
+      "territory": "fictional territory A",
+      "kind": "capacity_assessment",
+      "gate": "electrical_capacity",
+      "state": "unknown",
+      "source": "fixture:electrical_capacity",
+      "basis": "assumed_baseline",
+      "from": "2026-01-01",
+      "through": "2026-12-31"
+    }
+  ],
+  "real_discount_rate": "0.10",
+  "annual_flows": [
+    {
+      "year": 0,
+      "baseline": "0",
+      "option": "-100",
+      "unit": "GBP real base year zero"
+    },
+    {
+      "year": 1,
+      "baseline": "0",
+      "option": "121",
+      "unit": "GBP real base year zero"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  {"id":"statute-publications","parser":"atom","url":"https://www.legislation.gov.uk/new/data.feed","category":"legislation_publication","filter_subject":true},
+  {"id":"statute-effects","parser":"atom","url":"https://www.legislation.gov.uk/update/changes/affected/data.feed","category":"editorial_effect_record","filter_subject":true},
+  {"id":"desnz","parser":"govuk","url":"https://www.gov.uk/api/search.json?filter_organisations=department-for-energy-security-and-net-zero&order=-public_timestamp&count=50&fields=title,link,public_timestamp,content_store_document_type","category":"official_publication","filter_subject":false},
+  {"id":"environment-agency","parser":"govuk","url":"https://www.gov.uk/api/search.json?filter_organisations=environment-agency&q=infrastructure&order=-public_timestamp&count=50&fields=title,link,public_timestamp,content_store_document_type","category":"official_publication","filter_subject":false},
+  {"id":"planning-inspectorate","parser":"govuk","url":"https://www.gov.uk/api/search.json?filter_organisations=planning-inspectorate&q=energy&order=-public_timestamp&count=50&fields=title,link,public_timestamp,content_store_document_type","category":"official_publication","filter_subject":false},
+  {"id":"competition-decisions","parser":"govuk","url":"https://www.gov.uk/api/search.json?filter_organisations=competition-and-markets-authority&q=energy&order=-public_timestamp&count=50&fields=title,link,public_timestamp,content_store_document_type","category":"official_publication","filter_subject":false}
+]
