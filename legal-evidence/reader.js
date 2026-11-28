@@ -36,6 +36,7 @@ function context() {
   if (/^[1-9]\d{0,11}$/.test(ref || '')) {
     const link = byId('pipeline');
     const target = new URL(link.href);
+    target.searchParams.set('technology','all');
     target.searchParams.set('q',ref);
     link.href = target.href;
     link.textContent = 'Search Pipeline News 202611232245 for REPD ' + ref;
