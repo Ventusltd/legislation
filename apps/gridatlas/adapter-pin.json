@@ -4,5 +4,7 @@
   "path": "atlas/modules/202611280016-vicinity-legal-evidence.js",
   "sha256": "82a99b2522164a3ea928b3a3434728fd1191d0032bdc77ef850e15a6c48226c7",
   "preview_generation": "202611280016",
-  "candidate_pr": "https://github.com/Ventusltd/gridatlas/pull/112"
+  "candidate_pr": "https://github.com/Ventusltd/gridatlas/pull/112",
+  "focus_path": "atlas/modules/202611222130-vicinity-focus.js",
+  "focus_sha256": "8ea2546b2a1fab3007d3b7a81aa509baae323051b888afd252edb6bc4726f14e"
 }

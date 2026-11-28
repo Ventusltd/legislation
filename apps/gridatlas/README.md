@@ -17,3 +17,12 @@ GRIDATLAS_LEGAL_ADAPTER=/tmp/gridatlas-legal.js node --test apps/gridatlas/test.
 ## Release status
 
 The [GridAtlas candidate](https://github.com/Ventusltd/gridatlas/pull/112) owns the executable adapter. This repository retains the test fixture and SHA-256 pin. The replay checks the digest before evaluating the file. GridAtlas cuts immutable preview generations, hashes each cartridge and checks its composition. Owner acceptance occurs on GitHub after the preview cut and precedes production promotion. [Acceptance procedure](https://github.com/Ventusltd/gridatlas/blob/eac665a52e79f8dd426dd30f2d0880a47e45e4a2/tools/release/acceptance.mjs)
+
+The optional browser rehearsal needs Playwright, Chromium and the pinned focus cartridge below. It loads the actual focus and link modules against a synthetic mobile-sized card, follows its link into this checkout's reader, checks the reference and both technology filters, and swipes to a neighbour. The harness intercepts HTTP locally.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Ventusltd/gridatlas/38661e7d74961bed01303347ec72446c27fcba1e/atlas/modules/202611222130-vicinity-focus.js -o /tmp/gridatlas-focus.js
+GRIDATLAS_LEGAL_ADAPTER=/tmp/gridatlas-legal.js GRIDATLAS_VICINITY_FOCUS=/tmp/gridatlas-focus.js node apps/gridatlas/browser.cjs
+```
+
+Set CHROMIUM_EXECUTABLE_PATH if using a system Chromium binary.

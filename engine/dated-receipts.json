@@ -1,0 +1,53 @@
+[
+  {
+    "instrument": "ukpga/1989/29",
+    "version": "2024-01-01",
+    "locator": "schedule/4/paragraph/6",
+    "document_url": "https://www.legislation.gov.uk/ukpga/1989/29/2024-01-01/data.xml",
+    "provision_url": "https://www.legislation.gov.uk/ukpga/1989/29/schedule/4/paragraph/6/2024-01-01",
+    "document_sha256": "9fccdeb8430d2accbc1299ae24d793270577d1e1efd1bb91eddea2f7f458cccb",
+    "provision_sha256": "6246a910e5cbfc52e8f1b0fa3b1b64cb0fc8c5e808ccdf72c59033516af5b88c",
+    "retrieved_dates": [
+      "2026-11-28"
+    ],
+    "byte_offset": 3394873,
+    "logical_bytes": 10195,
+    "applicability": "unassessed",
+    "indexed_addresses": 6095,
+    "document_bytes": 6041577
+  },
+  {
+    "instrument": "ukpga/Geo5/15-16/20",
+    "version": "2024-01-01",
+    "locator": "section/1",
+    "document_url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/2024-01-01/data.xml",
+    "provision_url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/1/2024-01-01",
+    "document_sha256": "4e5aa6ddf12da98bf169112634acfdab4652c890d3746a74826cbffe2415aee9",
+    "provision_sha256": "5ec170d8f180bf535b113b71237d0eebbef959e4a0850bc3ac893f59fa00c319",
+    "retrieved_dates": [
+      "2026-11-28"
+    ],
+    "byte_offset": 22382,
+    "logical_bytes": 7320,
+    "applicability": "unassessed",
+    "indexed_addresses": 1312,
+    "document_bytes": 1251814
+  },
+  {
+    "instrument": "ukpga/Eliz2/9-10/33",
+    "version": "2024-01-01",
+    "locator": "section/1",
+    "document_url": "https://www.legislation.gov.uk/ukpga/Eliz2/9-10/33/2024-01-01/data.xml",
+    "provision_url": "https://www.legislation.gov.uk/ukpga/Eliz2/9-10/33/section/1/2024-01-01",
+    "document_sha256": "13bc3770f866821ddea2c196582878dbd193c85730e8bf412d3fd07bc45c02ee",
+    "provision_sha256": "fc01590f607bc20ae905ad11378a37e23f6b72ef1ba2708baf97006bd014ec59",
+    "retrieved_dates": [
+      "2026-11-28"
+    ],
+    "byte_offset": 181930,
+    "logical_bytes": 861,
+    "applicability": "unassessed",
+    "indexed_addresses": 372,
+    "document_bytes": 1352289
+  }
+]

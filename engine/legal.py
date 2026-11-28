@@ -12,6 +12,10 @@ from urllib.parse import urlsplit
 from xml.parsers import expat
 
 ROOT = Path(__file__).resolve().parents[1]
+MODERN_ID = r'/id/[a-z]+/[0-9]{4}/[0-9]+'
+REGNAL_ID = r'/id/ukpga/(?:Geo5|Eliz2)/[1-9][0-9]?(?:-[1-9][0-9]?)?/[1-9][0-9]*'
+METADATA = 'http://www.legislation.gov.uk/namespaces/metadata Metadata'
+ATOM_LINK = 'http://www.w3.org/2005/Atom link'
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS snapshots(digest TEXT UNIQUE NOT NULL, instrument TEXT NOT NULL,
  version TEXT NOT NULL, source_url TEXT NOT NULL, xml BLOB NOT NULL);
@@ -55,24 +59,32 @@ def locate(data, source_url):
     owners = []
     terms = []
     instrument = version = None
+    source_path = official_path(source_url)
+    self_links = []
+    in_metadata = False
 
     def start_element(name, attrs):
-        nonlocal instrument, version
+        nonlocal instrument, version, in_metadata
+        if len(stack) == 1 and name == METADATA:
+            in_metadata = True
+        if in_metadata and len(stack) == 2 and name == ATOM_LINK and attrs.get('rel') == 'self':
+            self_links.append(official_path(attrs['href']))
         if not stack:
             if name != 'http://www.legislation.gov.uk/namespaces/legislation Legislation':
                 raise ValueError('expected UK legislation XML')
             identity = official_path(attrs['IdURI'])
-            if not re.fullmatch(r'/id/[a-z]+/[0-9]{4}/[0-9]+', identity):
+            if not (re.fullmatch(MODERN_ID, identity) or re.fullmatch(REGNAL_ID, identity)):
                 raise ValueError('unsupported instrument identity')
             instrument = identity.removeprefix('/id/')
             document = official_path(attrs['DocumentURI'])
-            if official_path(source_url) != document + '/data.xml':
+            if source_path != document + '/data.xml':
                 raise ValueError('source and XML manifestation disagree')
             version = document.removeprefix('/' + instrument).lstrip('/') or 'revised-undated'
             if document != '/' + instrument and document != '/' + instrument + '/' + version:
                 raise ValueError('source document identity mismatch')
             if version not in ('enacted','made','revised-undated'):
-                date.fromisoformat(version)
+                if date.fromisoformat(version).isoformat() != version:
+                    raise ValueError('dated manifestation must use YYYY-MM-DD')
         identity = attrs.get('IdURI')
         record = None
         if identity and attrs.get('DocumentURI'):
@@ -93,7 +105,10 @@ def locate(data, source_url):
                 owners.append((locator, []))
         stack.append(record)
 
-    def end_element(_name):
+    def end_element(name):
+        nonlocal in_metadata
+        if len(stack) == 2 and name == METADATA:
+            in_metadata = False
         record = stack.pop()
         if record:
             owner, chunks = owners.pop()
@@ -117,6 +132,8 @@ def locate(data, source_url):
     parser.EndElementHandler = end_element
     parser.StartDoctypeDeclHandler = reject_doctype
     parser.Parse(data, True)
+    if self_links != [source_path]:
+        raise ValueError('publisher self link does not identify the supplied complete XML manifestation')
     return instrument, version, rows, terms
 
 

@@ -13,7 +13,8 @@ URL = f'{BASE}/{ID}/enacted/data.xml'
 DATE = '2026-11-28'
 CHILD = f'<P2 IdURI="{BASE}/id/{ID}/section/1/1" DocumentURI="{BASE}/{ID}/section/1/1/enacted"/>'
 SECTION = f'<P1 IdURI="{BASE}/id/{ID}/section/1" DocumentURI="{BASE}/{ID}/section/1/enacted"><Text test=">">A £1 fixture.</Text>{CHILD}</P1>'
-XML = f'<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" DocumentURI="{URL[:-9]}" IdURI="{BASE}/id/{ID}">{SECTION}</Legislation>'.encode()
+META = f'<m:Metadata xmlns:m="http://www.legislation.gov.uk/namespaces/metadata"><a:link xmlns:a="http://www.w3.org/2005/Atom" rel="self" href="{URL}"/></m:Metadata>'
+XML = f'<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" DocumentURI="{URL[:-9]}" IdURI="{BASE}/id/{ID}">{META}{SECTION}</Legislation>'.encode()
 
 
 class Retrieval(unittest.TestCase):
@@ -48,6 +49,25 @@ class Retrieval(unittest.TestCase):
             with self.assertRaises((sqlite3.IntegrityError,ValueError)):
                 ingest(self.db,data,url,DATE)
         self.assertEqual(self.db.execute('SELECT count(*) FROM snapshots').fetchone()[0],1)
+
+    def test_catalogue_identifiers_and_dated_snapshots(self):
+        catalogue = Path(__file__).resolve().parents[1] / 'data/catalogue.json'
+        for record in json.loads(catalogue.read_text()):
+            with self.subTest(instrument=record['id']):
+                url = URL.replace(ID,record['id']).replace('enacted','2024-01-01')
+                xml = XML.replace(ID.encode(),record['id'].encode()).replace(b'enacted',b'2024-01-01')
+                digest = ingest(self.db,xml,url,DATE)
+                _, receipt = get(self.db,digest,'section/1')
+                self.assertEqual((receipt['instrument'],receipt['version']),(record['id'],'2024-01-01'))
+
+    def test_regnal_refuses_false_identity_and_partial_document(self):
+        for identity in ['ukpga/Geo5/15-16/20/section/1','ukpga/Wrong/15-16/20','uksi/Geo5/15-16/20']:
+            with self.subTest(identity=identity), self.assertRaises(ValueError):
+                ingest(self.db, XML.replace(ID.encode(),identity.encode()), URL.replace(ID,identity), DATE)
+        partial = XML.replace(URL.encode(), URL.replace('/enacted/data.xml','/introduction/enacted/data.xml').encode())
+        for xml in [partial, XML.replace(META.encode(), b'')]:
+            with self.assertRaisesRegex(ValueError, 'self link'):
+                ingest(self.db, xml, URL, DATE)
 
     def test_corruption(self):
         self.db.execute('UPDATE snapshots SET xml=?',(XML.replace(b'fixture',b'failure'),))
