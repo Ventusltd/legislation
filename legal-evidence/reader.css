@@ -1,0 +1,34 @@
+* { box-sizing:border-box }
+:root { font: 100%/1.5 "Source Sans 3",system-ui,sans-serif; color:#162c32; background:#f6f8f6 }
+body { margin:0 }
+.wrap { width:min(74rem,100%); margin:0 auto; padding-inline:clamp(1rem,4vw,3rem) }
+header { padding-block:.8rem; background:#173a40; color:#d7e6df; font-size:.9rem }
+header span { font-weight:700; color:white }
+main { padding-block:clamp(1.5rem,4vw,3.5rem) }
+h1,h2,p { margin:0 0 .8rem }
+h1 { font: 600 clamp(2.25rem,5vw,3.8rem)/1.05 "Source Sans 3",system-ui,sans-serif; letter-spacing:-.045em }
+h2 { font-size:1.35rem; margin-top:1.7rem }
+dl { margin:0; display:flex; flex-wrap:wrap; gap:.5rem 1.5rem }
+dt,.meta,#count { color:#435b60; font-size:.875rem }
+dd { margin:0; font-weight:600; overflow-wrap:anywhere }
+.notice { padding:.9rem 1rem; margin-top:1.3rem; border-inline-start:.26rem solid #976f2a; background:#fbf2df }
+.filters { display:grid; grid-template-columns: 1.5fr 1fr 1fr; gap:.8rem }
+label { display:block; font-size:.875rem; font-weight:600 }
+input,select,button { font:inherit; color:inherit; padding:.58rem .75rem; background:white; border:1px solid #879c9d; border-radius:.2rem }
+input,select { width:100%; margin-top:.25rem; min-height:2.75rem }
+button { cursor:pointer }
+:focus-visible { outline:3px solid #b46100; outline-offset:2px }
+#suggestion { margin-top:.75rem }
+#count { margin:1rem 0 .5rem }
+article { border-top:1px solid #b8c8c6; padding:.7rem 0; overflow-wrap:anywhere }
+article h3 { font-size:1.02rem; margin:0 0 .13rem }
+article p,.case p { margin:0 0 .2rem }
+details { font-size:.9rem; margin-top:.3rem }
+summary { cursor:pointer; color:#28576a; width:fit-content }
+details p { margin-top:.25rem }
+a { color:#126376; text-underline-offset:.15em }
+.case { border-top:2px solid #173a40; padding-bottom:1rem; margin-top:1.75rem }
+.case nav { display:flex; flex-wrap:wrap; gap:.65rem 1.2rem; margin-top:.65rem }
+@media(max-width:700px){.filters{grid-template-columns:1fr}.wrap{padding-inline:1rem}}
+
+.registers { display:flex; flex-wrap:wrap; gap:.35rem 1.15rem; font-size:.9rem }

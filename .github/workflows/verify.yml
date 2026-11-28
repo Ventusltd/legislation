@@ -21,3 +21,14 @@ jobs:
           python engine/legal.py get "$db" "$digest" schedule/4/paragraph/6 --xml > "$RUNNER_TEMP/paragraph.xml"
           cmp "$RUNNER_TEMP/paragraph.xml" engine/wayleave-enacted.fragment.xml
       - run: node protections/screen.mjs .cvaa/contracts/legal-evidence.json protections/fixtures
+  reader:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python legal-evidence/browser_acceptance.py
