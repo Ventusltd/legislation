@@ -20,8 +20,8 @@ function officialLink(label, address) {
   return anchor;
 }
 
-async function getJson(path) {
-  const response = await fetch(path);
+async function getJson(path, options) {
+  const response = await fetch(path, options);
   if (!response.ok) throw new Error('HTTP ' + response.status);
   return response.json();
 }
@@ -58,21 +58,22 @@ function showSourceEdition(knownReleases) {
 
 async function releaseLinks() {
   const link = byId('pipeline');
-  link.href = pipelineLocation(knownPipeline).href;
   showSourceEdition(new Set([knownPipeline]));
   try {
-    const register = await getJson(releaseRegister);
+    const register = await getJson(releaseRegister, {signal: AbortSignal.timeout(8000)});
     const app = register.entities.find(entity => entity.id === 'pipeline-news');
     const releases = new Set(app.releases
       .filter(item => /^\d{12}$/.test(item.id) && item.url === pipelineBase + item.id + '/')
       .map(item => item.id));
-    if (!releases.has(app.operative_release_id)) return;
+    if (!releases.has(app.operative_release_id)) throw new Error('Invalid operative release');
     link.href = pipelineLocation(app.operative_release_id).href;
     link.textContent = 'Current Pipeline News · ' + app.operative_release_id;
     showSourceEdition(releases);
   } catch {
-    // The explicitly labelled local edition remains usable when the register is offline.
+    link.href = pipelineLocation(knownPipeline).href;
+    link.textContent = 'Pipeline News · edition ' + knownPipeline;
   }
+  link.hidden = false;
 }
 
 function context() {
