@@ -26,21 +26,61 @@ async function getJson(path) {
   return response.json();
 }
 
+const releaseRegister = 'https://globalgrid2050.com/homepage-shell/data/homepage.json';
+const pipelineBase = 'https://globalgrid2050.com/uk_renewables_pipeline/';
+const knownPipeline = '202611232245';
+
+function pipelineLocation(release) {
+  const url = new URL(pipelineBase + release + '/');
+  const ref = query.get('repd_ref');
+  if (/^[1-9]\d{0,11}$/.test(ref || '')) {
+    url.searchParams.set('technology','all');
+    url.searchParams.set('q',ref);
+  }
+  return url;
+}
+
+function showSourceEdition(knownReleases) {
+  const source = (query.get('source_app') || '').toLowerCase();
+  const release = query.get('source_release');
+  const link = byId('source-edition');
+  if (source === 'pipelinenews' && knownReleases.has(release)) {
+    link.href = pipelineLocation(release).href;
+    link.textContent = 'Pipeline News source edition · ' + release;
+  } else if (source === 'gridatlas' && ['202611222343','202611280016'].includes(release)) {
+    link.href = 'https://ventusltd.github.io/gridatlas/atlas/v/' + release + '/';
+    link.textContent = 'GridAtlas source edition · ' + release;
+  } else {
+    return;
+  }
+  link.hidden = false;
+}
+
+async function releaseLinks() {
+  const link = byId('pipeline');
+  link.href = pipelineLocation(knownPipeline).href;
+  showSourceEdition(new Set([knownPipeline]));
+  try {
+    const register = await getJson(releaseRegister);
+    const app = register.entities.find(entity => entity.id === 'pipeline-news');
+    const releases = new Set(app.releases
+      .filter(item => /^\d{12}$/.test(item.id) && item.url === pipelineBase + item.id + '/')
+      .map(item => item.id));
+    if (!releases.has(app.operative_release_id)) return;
+    link.href = pipelineLocation(app.operative_release_id).href;
+    link.textContent = 'Current Pipeline News · ' + app.operative_release_id;
+    showSourceEdition(releases);
+  } catch {
+    // The explicitly labelled local edition remains usable when the register is offline.
+  }
+}
+
 function context() {
   const fields = [
     ['Project', 'project'], ['REPD reference', 'repd_ref'], ['Source release', 'source_release'], ['Technology', 'technology'],
     ['Project status', 'status'], ['Capacity (MW)', query.has('mw') ? 'mw' : 'MW'],
     ['Jurisdiction supplied by source', 'jurisdiction'], ['Source application', 'source_app']
   ];
-  const ref = query.get('repd_ref');
-  if (/^[1-9]\d{0,11}$/.test(ref || '')) {
-    const link = byId('pipeline');
-    const target = new URL(link.href);
-    target.searchParams.set('technology','all');
-    target.searchParams.set('q',ref);
-    link.href = target.href;
-    link.textContent = 'Search Pipeline News 202611232245 for REPD ' + ref;
-  }
   if (!fields.some(([, key]) => query.get(key)?.trim())) return;
   byId('project-context').hidden = false;
   byId('example').hidden = true;
@@ -153,5 +193,6 @@ async function loadCase() {
 }
 
 context();
+releaseLinks();
 loadCatalogue();
 loadCase();
