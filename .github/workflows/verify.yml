@@ -21,6 +21,20 @@ jobs:
           python engine/legal.py get "$db" "$digest" schedule/4/paragraph/6 --xml > "$RUNNER_TEMP/paragraph.xml"
           cmp "$RUNNER_TEMP/paragraph.xml" engine/wayleave-enacted.fragment.xml
       - run: node protections/screen.mjs .cvaa/contracts/legal-evidence.json protections/fixtures
+      - name: Load the admitted CVAA legal vaccine
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: Ventusltd/cvaa
+          ref: f14e8fa17d228f2b15fb48570907d9d295292720
+          path: .cvaa/registry
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /vaccines.lock
+            /vaccines/202611280012-legal-evidence-screening.md
+            /tools/antibody-runner.mjs
+      - name: Replay the registered antibody against the production receipt
+        run: node protections/verify-registry.mjs .cvaa/registry .cvaa/contracts/legal-evidence.json
   reader:
     runs-on: ubuntu-24.04
     timeout-minutes: 8
