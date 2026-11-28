@@ -1,0 +1,10 @@
+{
+  "scenario": "Fictional English solar and battery project. The numeric reference is a test token, never a register match. Do not submit the test arrival to a live map.",
+  "test_only_ref": "999999999991",
+  "gridatlas_arrival": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=999999999991&project=Training+Meadow+Solar+and+Storage&technology=Solar+Photovoltaics+and+Battery+Storage&status=Application+Submitted&capacity_mw=48&latitude=52.1&longitude=-1.2&journey=vicinity&origin_type=repd&origin_id=repd%3A999999999991&radius_km=10",
+  "expected_context": {"source_app":"gridatlas","repd_ref":"999999999991","project":"Training Meadow Solar and Storage","technology":"Solar Photovoltaics and Battery Storage","status":"Application Submitted","mw":"48"},
+  "question": "Which evidence would be needed before relying on land access or treating a mapped substation as an available point of connection?",
+  "topic_references": ["ukpga/1989/29", "ukpga/1990/8", "ukpga/2008/29", "uksi/2020/1218", "uksi/2017/571"],
+  "expected_gaps": ["dated planning decision and approved works", "proved land agreement and actor/authority", "network operator connection agreement", "evidenced export capacity", "storage charging and discharge terms"],
+  "outcome": "insufficient evidence"
+}

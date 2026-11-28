@@ -1,0 +1,27 @@
+{
+  "checked": "2026-11-28",
+  "publisher": "Ventusltd/globalgrid2050",
+  "homepage": "https://globalgrid2050.com/",
+  "edition_url": "https://globalgrid2050.com/uk_renewables_pipeline/202611232245/",
+  "source_commit": "58e003ee77c4e90b6ee9c8a0e7b042218a2dba28",
+  "manifest": "https://globalgrid2050.com/uk_renewables_pipeline/202611232245/data/v9.1/build_manifest.json",
+  "manifest_sha256": "eb59fee0ab9bd4bf304cf7957755e69647038ad2360eabe680848d14e636c304",
+  "schema": "globalgrid2050.v9.project-spine-build.v9.1",
+  "dataset": "DESNZ Renewable Energy Planning Database Q3 2026",
+  "total": 7775,
+  "partitions": 16,
+  "reference": "9873",
+  "reference_partition": "data/v9.1/projects/part-001.json",
+  "partition_sha256": "1dec5e14cb05d5d47a3543d66a8970a5dc6e74e3cd444c1471befba2fad0a2aa",
+  "partition_schema": "globalgrid2050.v9.project-partition.v9.1",
+  "date_fields": [
+    "repd_record_updated",
+    "planning_application_submitted",
+    "planning_permission_granted",
+    "planning_permission_refused",
+    "planning_application_withdrawn",
+    "planning_permission_expired",
+    "under_construction",
+    "operational"
+  ]
+}
