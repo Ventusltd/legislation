@@ -1,0 +1,64 @@
+[
+  {
+    "provision": "/ukpga/1989/29/schedule/4/paragraph/6",
+    "editions": [
+      "enacted",
+      "2020-01-01"
+    ],
+    "source_sha256": [
+      "98f294198d6dd9c8f4c92ecde1be1e739934a9937702b07651a7402ea00dc612",
+      "1df161dd7ac16852c1f8e0cf87ef72019bc9b36e25094aebf9271021d0f54ce8"
+    ],
+    "changed_block_ranges": [],
+    "block_numbering": "zero-based, end-exclusive",
+    "applicability": "requires separate legal evidence"
+  },
+  {
+    "provision": "/ukpga/1989/29/schedule/4/paragraph/6",
+    "editions": [
+      "2020-01-01",
+      "2024-01-01"
+    ],
+    "source_sha256": [
+      "1df161dd7ac16852c1f8e0cf87ef72019bc9b36e25094aebf9271021d0f54ce8",
+      "e9c7b5935a7ec3ec738a9ba2a77a98a07cfa011d0d486b5d9d87576631d0d4e7"
+    ],
+    "changed_block_ranges": [
+      {
+        "operation": "replace",
+        "old_blocks": [
+          1,
+          2
+        ],
+        "new_blocks": [
+          1,
+          2
+        ]
+      },
+      {
+        "operation": "replace",
+        "old_blocks": [
+          5,
+          6
+        ],
+        "new_blocks": [
+          5,
+          6
+        ]
+      },
+      {
+        "operation": "insert",
+        "old_blocks": [
+          22,
+          22
+        ],
+        "new_blocks": [
+          22,
+          23
+        ]
+      }
+    ],
+    "block_numbering": "zero-based, end-exclusive",
+    "applicability": "requires separate legal evidence"
+  }
+]

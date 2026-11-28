@@ -1,0 +1,49 @@
+{
+  "state": "research_candidates",
+  "dictionary_git_blob": "919d932ad840f7ab0c9d3d47cd330d78284ba012",
+  "dictionary_count": 94,
+  "proposals": [
+    {
+      "command": "FIND LEGISLATION",
+      "output": "Return matching catalogue identifiers with explicit match basis.",
+      "refusal": "Refuse a unique resolution for an ambiguous match.",
+      "binding": null
+    },
+    {
+      "command": "RETRIEVE SECTION",
+      "output": "Return the exact provision, version locator and stored byte digest.",
+      "refusal": "Refuse to substitute a parent provision or neighbouring version.",
+      "binding": null
+    },
+    {
+      "command": "CHECK COMMENCEMENT",
+      "output": "Return evidenced commencement intervals by provision, territory and purpose.",
+      "refusal": "Refuse blanket commencement inferred from enactment.",
+      "binding": null
+    },
+    {
+      "command": "TRACE AMENDMENTS",
+      "output": "Return dated affecting instruments, effects and unresolved outstanding changes.",
+      "refusal": "Refuse a complete-chain claim with unresolved effects.",
+      "binding": null
+    },
+    {
+      "command": "CHECK JURISDICTION",
+      "output": "Report separately enactment jurisdiction, statutory extent and territorial application.",
+      "refusal": "Refuse application from extent or map location alone.",
+      "binding": null
+    },
+    {
+      "command": "COMPARE STATUTORY VERSIONS",
+      "output": "Return version-identified provision differences with provenance.",
+      "refusal": "Refuse an unversioned comparison.",
+      "binding": null
+    },
+    {
+      "command": "IDENTIFY APPLICABLE LAW",
+      "output": "Return candidate rules and remaining fact and professional review requirements.",
+      "refusal": "Refuse definitive applicability where exceptions or facts are unresolved.",
+      "binding": null
+    }
+  ]
+}
