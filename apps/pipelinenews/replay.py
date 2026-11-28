@@ -26,7 +26,7 @@ def replay():
         raise ValueError("Unexpected source schema or record identity")
     if not set(spec["date_fields"]).issubset(row):
         raise ValueError("Project date fields changed")
-    return spec["edition_url"] + "?" + urlencode({"q": row["repd_ref"]})
+    return spec["edition_url"] + "?" + urlencode({"technology": "all", "q": row["repd_ref"]})
 
 
 if __name__ == "__main__":

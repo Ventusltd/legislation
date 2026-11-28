@@ -55,7 +55,7 @@ def main():
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         page.goto(address + '?source_app=GridAtlas&jurisdiction=Wales&repd_ref=9873&source_release=202611222343')
         expect(page.locator('#context')).to_contain_text('202611222343')
-        expect(page.locator('#pipeline')).to_have_attribute('href', 'https://globalgrid2050.com/uk_renewables_pipeline/202611232245/?q=9873')
+        expect(page.locator('#pipeline')).to_have_attribute('href', 'https://globalgrid2050.com/uk_renewables_pipeline/202611232245/?technology=all&q=9873')
         expect(page.locator('#context')).to_contain_text('Wales')
         page.route('**/data/catalogue.json', lambda route: route.fulfill(status=503,body='unavailable'))
         page.goto(address)
