@@ -18,4 +18,6 @@ Omit `--online` for an offline integrity check. The online check compares every 
 
 [Parliamentary publications](https://bills.parliament.uk/bills/4319/publications) · [Parliamentary stages](https://bills.parliament.uk/bills/4319/stages) · [Introduced Bill](https://publications.parliament.uk/pa/bills/cbill/59-02/0176/260176.html) · [Consultation response](https://www.gov.uk/government/consultations/electricity-network-infrastructure-consents-land-access-and-rights/outcome/electricity-network-infrastructure-consents-land-access-and-rights-government-response)
 
+The [Bill 176 section index](bill-176/README.md) lists the introduced provisions on renewable and storage schemes, network consents and land access, and energy data, with page references and commencement routes.
+
 The [dated full-read versus selective-read experiment](replay/README.md) uses the fictional scenario to compare retrieval cost and inspect the same missing land-rights evidence. It identifies the upstream project register by reference and edition only.
