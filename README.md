@@ -13,6 +13,7 @@ For a solar, battery or wind project, use the project’s existing REPD referenc
 | Which publications cover a subject? | [Searchable catalogue and authority register](data/README.md) |
 | What did this provision say in a particular edition? | [Selective statutory retrieval](engine/README.md) and [dated edition comparison](editions/README.md) |
 | How do proposed changes affect a wayleave enquiry? | [IA6 baseline, Bill clauses and verified PDF](case/README.md) |
+| Which Bill 176 provisions affect renewable, storage and network projects? | [Bill 176 section index](case/bill-176/README.md) |
 | What evidence is missing for a fictional project? | [Eight research contracts and synthetic screening](contracts/README.md) |
 | Which official listings have changed? | [Daily monitor](tracking/README.md) and [historical journal](https://github.com/Ventusltd/legislation/tree/tracking-history) |
 | How do we catch unsupported conclusions? | [Legal screening tests](protections/README.md) |

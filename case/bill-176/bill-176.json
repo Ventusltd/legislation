@@ -1,0 +1,920 @@
+{
+  "id": "case:gb:eib-2026:bill-176-introduced",
+  "research_date": "2026-12-04",
+  "document": {
+    "title": "Energy Independence Bill",
+    "type": "public bill as introduced",
+    "identity": "Bill 176 (59/2)",
+    "house": "House of Commons",
+    "ordered_to_be_printed": "2026-11-04",
+    "explanatory_notes": "Bill 176—EN, prepared by the Department for Energy Security and Net Zero (stated on PDF page 1)",
+    "pages": 342,
+    "page_offset": "printed Bill page = PDF page - 14 (PDF pages 1-14 are statements and contents; PDF pages 2, 14 and 341 are blank)",
+    "repository_file": null,
+    "sha256": "d47b28d53135c38dc9b2360aba32372c4bb27cc39c37dd88947d9e26e2c4bb37",
+    "git_blob_sha1": "e59c62a6fe9d1e81afbad95b002db10a0903bbfd",
+    "bytes": 15439787,
+    "url": "https://publications.parliament.uk/pa/bills/cbill/59-02/0176/260176.pdf",
+    "identity_check": "User-supplied copy hashed on 2026-12-04. Not yet compared with the Parliament-hosted PDF: the host was unreachable from the preparing session. Run verify_bill176.py --online to compare.",
+    "licensing": "Parliamentary copyright House of Commons 2026; reproduction under the Open Parliament Licence (as stated on PDF page 342). Reference and digest only in this assembly; section summaries are original paraphrase."
+  },
+  "bill": {
+    "title": "Energy Independence Bill",
+    "id": "parliament-bill:4319",
+    "version": "Commons Bill 176, session 2026–27, as introduced",
+    "status": "proposed",
+    "assent_date": null,
+    "commencement_date": null,
+    "commencement_clause": "section 185 (Bill p. 235, PDF p. 249)",
+    "extent_clause": "section 184 (Bill p. 233, PDF p. 247)",
+    "text": "https://publications.parliament.uk/pa/bills/cbill/59-02/0176/260176.html",
+    "official_publications": "https://bills.parliament.uk/bills/4319/publications"
+  },
+  "relevance_tags": {
+    "REPD": "schemes applying across a renewable project's lifecycle (renewables obligation, feed-in tariffs, guarantees of origin, offshore fees, community benefit)",
+    "grid-connection": "network licensing, consents and commissioning",
+    "land-access": "wayleaves, street works and powers of entry",
+    "storage": "provisions naming or covering energy storage",
+    "community-benefit": "community benefit agreements and community energy",
+    "data": "information requirements, registers, disclosure and publication"
+  },
+  "page_convention": "pdf_page = physical page in the 342-page PDF; printed_page = Bill page number (pdf_page - 14). Pages give where each section starts and the page where the next section starts.",
+  "sections": [
+    {
+      "section": 1,
+      "title": "Administration etc of the renewables obligation and certificate purchase obligation",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 15,
+      "pdf_page_end": 15,
+      "printed_page": 1,
+      "printed_page_end": 1,
+      "summary": "Gives effect to Schedule 1, which amends the Electricity Act 1989 (sections 32 to 32Z2) and other legislation on the administration and enforcement of the renewables obligation and the certificate purchase obligation, and makes transitional provision.",
+      "keywords": [
+        "renewables obligation",
+        "certificate purchase obligation",
+        "designated administrator",
+        "Schedule 1"
+      ],
+      "relevance": [
+        "REPD"
+      ],
+      "amends": [
+        "Electricity Act 1989",
+        "Insolvency Act 1986",
+        "Insolvency (Northern Ireland) Order 1989",
+        "Financial Services and Markets Act 2000"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(a))"
+    },
+    {
+      "section": "Schedule 1",
+      "title": "Administration etc of the renewables obligation and the certificate purchase obligation",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 251,
+      "pdf_page_end": 261,
+      "printed_page": 237,
+      "printed_page_end": 247,
+      "summary": "Provides for a designated administrator of the renewables obligation and of GB certificates under the certificate purchase obligation, designated by order (may be the Secretary of State), replacing references to the Authority; inserts enforcement sections 32IA and 32WA; amends section 32R (CFD counterparty designation); transitional provision treats GEMA as initial designated administrator.",
+      "keywords": [
+        "renewables obligation",
+        "certificate purchase obligation",
+        "designated administrator",
+        "CFD counterparty",
+        "enforcement"
+      ],
+      "relevance": [
+        "REPD"
+      ],
+      "amends": [
+        "Electricity Act 1989",
+        "Insolvency Act 1986",
+        "Insolvency (Northern Ireland) Order 1989",
+        "Financial Services and Markets Act 2000"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(a))"
+    },
+    {
+      "section": 2,
+      "title": "Administration of the renewables obligation in Northern Ireland",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 15,
+      "pdf_page_end": 16,
+      "printed_page": 1,
+      "printed_page_end": 2,
+      "summary": "Amends section 121 of the Energy Act 2004 so that the person designated as administrator by a renewables obligation order (under new section 32(8) of the 1989 Act), rather than GEMA, may act on behalf of the Northern Ireland regulator. Existing arrangements continue.",
+      "keywords": [
+        "renewables obligation",
+        "Northern Ireland",
+        "designated administrator"
+      ],
+      "relevance": [
+        "REPD"
+      ],
+      "amends": [
+        "Energy Act 2004"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(b))"
+    },
+    {
+      "section": 3,
+      "title": "Administration of schemes relating to feed-in tariffs etc",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 16,
+      "pdf_page_end": 19,
+      "printed_page": 2,
+      "printed_page_end": 5,
+      "summary": "Amends sections 41 and 43 of the Energy Act 2008 so that feed-in tariff schemes are administered by a 'designated administrator' designated by Secretary of State order (which may be the Secretary of State), adds enforcement and penalty-appeal provision, and treats GEMA as the initial designated administrator.",
+      "keywords": [
+        "feed-in tariffs",
+        "designated administrator",
+        "enforcement",
+        "licence conditions"
+      ],
+      "relevance": [
+        "REPD"
+      ],
+      "amends": [
+        "Energy Act 2008"
+      ],
+      "commencement": "On the day the Act is passed (s.185(3)(a))"
+    },
+    {
+      "section": 4,
+      "title": "Guarantee of origin certificates",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 19,
+      "pdf_page_end": 21,
+      "printed_page": 5,
+      "printed_page_end": 7,
+      "summary": "Enables the Secretary of State (GB) and the Department for the Economy (NI) to make regulations for a guarantee of origin certificate scheme: designation of an administrator, accreditation, applications, issue, transfer, cancellation, recognition of other certificates, and a register with publication of information and reports.",
+      "keywords": [
+        "guarantee of origin",
+        "certificates",
+        "accreditation",
+        "register",
+        "publication"
+      ],
+      "relevance": [
+        "REPD",
+        "data"
+      ],
+      "amends": [],
+      "commencement": "On the day the Act is passed (s.185(3)(a))"
+    },
+    {
+      "section": 5,
+      "title": "Guarantee of origin certificates: compliance and enforcement",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 21,
+      "pdf_page_end": 23,
+      "printed_page": 7,
+      "printed_page_end": 9,
+      "summary": "Regulations under section 4 may provide for monitoring and enforcement, including powers for the administrator to require information, require access to plant or facilities, suspend certificates, pause issue during compliance assessment, and reduce over-issued certificates. Financial penalties require a right of appeal.",
+      "keywords": [
+        "guarantee of origin",
+        "compliance",
+        "information",
+        "access to plant",
+        "penalties"
+      ],
+      "relevance": [
+        "REPD",
+        "data"
+      ],
+      "amends": [],
+      "commencement": "On the day the Act is passed (s.185(3)(a))"
+    },
+    {
+      "section": 6,
+      "title": "Guarantee of origin certificates: supplementary provision",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 23,
+      "pdf_page_end": 23,
+      "printed_page": 9,
+      "printed_page_end": 9,
+      "summary": "Supplementary provision for guarantee of origin regulations: application to the Crown, the territorial sea and designated continental shelf areas; negative procedure for Secretary of State regulations; Northern Ireland competence and procedure.",
+      "keywords": [
+        "guarantee of origin",
+        "territorial sea",
+        "negative procedure",
+        "Northern Ireland"
+      ],
+      "relevance": [
+        "REPD"
+      ],
+      "amends": [],
+      "commencement": "On the day the Act is passed (s.185(3)(a))"
+    },
+    {
+      "section": 7,
+      "title": "Arrangements for GB administrator to act on behalf of NI administrator",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 23,
+      "pdf_page_end": 25,
+      "printed_page": 9,
+      "printed_page_end": 11,
+      "summary": "Amends section 121A of the Energy Act 2004 so that the relevant GB administrator may act on behalf of the relevant NI administrator for both the 2003 guarantees of origin functions and the new section 4 functions.",
+      "keywords": [
+        "guarantee of origin",
+        "Northern Ireland",
+        "administrator arrangements"
+      ],
+      "relevance": [
+        "REPD"
+      ],
+      "amends": [
+        "Energy Act 2004"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(c))"
+    },
+    {
+      "section": 13,
+      "title": "Disclosure of information",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 30,
+      "pdf_page_end": 32,
+      "printed_page": 16,
+      "printed_page_end": 18,
+      "summary": "Allows the DESNZ Secretary of State to require GEMA and scheme administrators (renewables obligation, certificate purchase, transmission proximity benefits, feed-in tariffs, renewable heat incentive, guarantees of origin) to disclose specified information, and permits information-sharing among those bodies without breach of confidence or other disclosure restrictions.",
+      "keywords": [
+        "disclosure of information",
+        "GEMA",
+        "designated administrator",
+        "renewables obligation",
+        "feed-in tariffs"
+      ],
+      "relevance": [
+        "data",
+        "REPD"
+      ],
+      "amends": [],
+      "commencement": "Two months after the Act is passed (s.185(4)(e))"
+    },
+    {
+      "section": 14,
+      "title": "Amendment of section 105 of the Utilities Act 2000",
+      "part": 1,
+      "part_title": "Warm Homes Agency",
+      "chapter": null,
+      "chapter_title": null,
+      "pdf_page": 32,
+      "pdf_page_end": 33,
+      "printed_page": 18,
+      "printed_page_end": 19,
+      "summary": "Amends section 105 of the Utilities Act 2000 (restrictions on disclosure) to add exceptions for disclosures under sections 4 to 6 and 13 and for functions under the renewables obligation, transmission proximity benefits, feed-in tariff and guarantee of origin provisions.",
+      "keywords": [
+        "Utilities Act 2000 section 105",
+        "disclosure",
+        "exceptions"
+      ],
+      "relevance": [
+        "data"
+      ],
+      "amends": [
+        "Utilities Act 2000"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(e))"
+    },
+    {
+      "section": 96,
+      "title": "Information notices",
+      "part": 3,
+      "part_title": "Specified Energy Intermediary Services",
+      "chapter": 5,
+      "chapter_title": "Miscellaneous provisions",
+      "pdf_page": 125,
+      "pdf_page_end": 125,
+      "printed_page": 111,
+      "printed_page_end": 111,
+      "summary": "For Part 3 (specified energy intermediary services), defines an information notice requiring information or documents, including about other group members, within a specified period and form; GEMA may require verification or authentication.",
+      "keywords": [
+        "information notice",
+        "GEMA",
+        "documents",
+        "Part 3"
+      ],
+      "relevance": [
+        "data"
+      ],
+      "amends": [],
+      "commencement": "By commencement regulations (s.185(1)), subject to s.185(3)(s) so far as the provision confers a regulation-making power"
+    },
+    {
+      "section": 97,
+      "title": "Information and documents: publication, retention and disclosure",
+      "part": 3,
+      "part_title": "Specified Energy Intermediary Services",
+      "chapter": 5,
+      "chapter_title": "Miscellaneous provisions",
+      "pdf_page": 125,
+      "pdf_page_end": 126,
+      "printed_page": 111,
+      "printed_page_end": 112,
+      "summary": "Allows copying and retention of documents produced under Part 3, retention for legal proceedings, and a requirement to state where a missing document is; amends section 105 of the Utilities Act 2000 to add an exception for Part 3 functions.",
+      "keywords": [
+        "documents",
+        "retention",
+        "disclosure",
+        "Utilities Act 2000 section 105"
+      ],
+      "relevance": [
+        "data"
+      ],
+      "amends": [
+        "Utilities Act 2000"
+      ],
+      "commencement": "By commencement regulations (s.185(1)), subject to s.185(3)(s) so far as the provision confers a regulation-making power"
+    },
+    {
+      "section": 98,
+      "title": "Provision of information etc: supplementary",
+      "part": 3,
+      "part_title": "Specified Energy Intermediary Services",
+      "chapter": 5,
+      "chapter_title": "Miscellaneous provisions",
+      "pdf_page": 126,
+      "pdf_page_end": 126,
+      "printed_page": 112,
+      "printed_page_end": 112,
+      "summary": "Information requirements under Part 3 do not extend to material privileged in civil proceedings; compliance does not breach confidence or other disclosure restrictions; the recipient may require an explanation of a produced document.",
+      "keywords": [
+        "information",
+        "privilege",
+        "confidentiality"
+      ],
+      "relevance": [
+        "data"
+      ],
+      "amends": [],
+      "commencement": "By commencement regulations (s.185(1)), subject to s.185(3)(s) so far as the provision confers a regulation-making power"
+    },
+    {
+      "section": 103,
+      "title": "Renewables obligation and certificate purchase obligation: costs support",
+      "part": 4,
+      "part_title": "Energy Affordability",
+      "chapter": 1,
+      "chapter_title": "Support for costs of renewables obligation and certificate purchase obligation",
+      "pdf_page": 128,
+      "pdf_page_end": 130,
+      "printed_page": 114,
+      "printed_page_end": 116,
+      "summary": "Inserts section 32Z3 and Schedule 7A into the Electricity Act 1989: the Secretary of State may give financial assistance towards costs connected with renewables obligation and certificate purchase orders, may require benefits to be passed on (affirmative regulations), and may direct supply licence holders.",
+      "keywords": [
+        "renewables obligation",
+        "certificate purchase obligation",
+        "financial assistance",
+        "Schedule 7A"
+      ],
+      "relevance": [
+        "REPD"
+      ],
+      "amends": [
+        "Electricity Act 1989",
+        "Utilities Act 2000"
+      ],
+      "commencement": "By commencement regulations (s.185(1)), subject to s.185(3)(s) so far as the provision confers a regulation-making power"
+    },
+    {
+      "section": 117,
+      "title": "Provision of benefits by operator of generating station to local community",
+      "part": 5,
+      "part_title": "Community Benefits and Community Energy",
+      "chapter": 1,
+      "chapter_title": "Community benefits",
+      "pdf_page": 145,
+      "pdf_page_end": 149,
+      "printed_page": 131,
+      "printed_page_end": 135,
+      "summary": "Inserts sections 38E to 38I into the Electricity Act 1989: regulations may require operators of onshore wind and ground-mounted solar PV generating stations to enter community benefit agreements (payments to a fund or other benefits), with provision on terms, regulator, register, penalties, cost-recovery levy and exceptions.",
+      "keywords": [
+        "community benefit",
+        "onshore wind",
+        "ground mounted solar",
+        "register",
+        "levy",
+        "exceptions"
+      ],
+      "relevance": [
+        "community-benefit",
+        "REPD",
+        "data"
+      ],
+      "amends": [
+        "Electricity Act 1989"
+      ],
+      "commencement": "On the day the Act is passed (s.185(3)(g))"
+    },
+    {
+      "section": 118,
+      "title": "Meaning of community energy group",
+      "part": 5,
+      "part_title": "Community Benefits and Community Energy",
+      "chapter": 2,
+      "chapter_title": "Community energy",
+      "pdf_page": 149,
+      "pdf_page_end": 150,
+      "printed_page": 135,
+      "printed_page_end": 136,
+      "summary": "Defines a 'community energy group' for Part 5 Chapter 2: a legal person in England and Wales or Scotland carrying on in Great Britain activities on renewable energy production or energy storage, supply, use, management or conservation, aimed at benefiting a community.",
+      "keywords": [
+        "community energy group",
+        "renewable energy",
+        "storage",
+        "community"
+      ],
+      "relevance": [
+        "community-benefit",
+        "storage"
+      ],
+      "amends": [],
+      "commencement": "On the day the Act is passed (s.185(3)(g))"
+    },
+    {
+      "section": 119,
+      "title": "Community energy regulations",
+      "part": 5,
+      "part_title": "Community Benefits and Community Energy",
+      "chapter": 2,
+      "chapter_title": "Community energy",
+      "pdf_page": 150,
+      "pdf_page_end": 151,
+      "printed_page": 136,
+      "printed_page_end": 137,
+      "summary": "Enables community energy regulations requiring designated electricity suppliers (specified by customers, turnover, market share or volume) to offer to contract with eligible community energy groups, with provision on contract terms, monitoring and enforcement.",
+      "keywords": [
+        "community energy",
+        "electricity suppliers",
+        "contracts"
+      ],
+      "relevance": [
+        "community-benefit",
+        "REPD"
+      ],
+      "amends": [],
+      "commencement": "On the day the Act is passed (s.185(3)(g))"
+    },
+    {
+      "section": 120,
+      "title": "Community electricity right regulations",
+      "part": 5,
+      "part_title": "Community Benefits and Community Energy",
+      "chapter": 2,
+      "chapter_title": "Community energy",
+      "pdf_page": 151,
+      "pdf_page_end": 151,
+      "printed_page": 137,
+      "printed_page_end": 137,
+      "summary": "Amends Schedule 6 to the Infrastructure Act 2015 (community electricity right): the capacity threshold in paragraphs 2(2) and 3(3)(b) changes from 5 megawatts to 1 megawatt, and the figure in paragraph 10(3) changes from 5% to 20%.",
+      "keywords": [
+        "community electricity right",
+        "1 megawatt",
+        "Infrastructure Act 2015"
+      ],
+      "relevance": [
+        "community-benefit",
+        "REPD"
+      ],
+      "amends": [
+        "Infrastructure Act 2015"
+      ],
+      "commencement": "On the day the Act is passed (s.185(3)(g))"
+    },
+    {
+      "section": 127,
+      "title": "Licence required for provision of dedicated network services",
+      "part": 6,
+      "part_title": "Reformed National Pricing",
+      "chapter": 2,
+      "chapter_title": "New licensable activities",
+      "pdf_page": 158,
+      "pdf_page_end": 159,
+      "printed_page": 144,
+      "printed_page_end": 145,
+      "summary": "Makes provision of a 'dedicated network service' (frequency response including by releasing or absorbing energy, reactive power/voltage control, fault current) a licensable activity under the Electricity Act 1989, creating a dedicated network services licence that cannot be held with specified other licences.",
+      "keywords": [
+        "dedicated network services licence",
+        "frequency response",
+        "reactive power",
+        "fault current"
+      ],
+      "relevance": [
+        "grid-connection",
+        "storage"
+      ],
+      "amends": [
+        "Electricity Act 1989"
+      ],
+      "commencement": "Two months after passing (s.185(4)(m)), except subsections (2)(a) and (3), which follow s.185(1)"
+    },
+    {
+      "section": 136,
+      "title": "Consent for overhead lines",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 1,
+      "chapter_title": "Consents and rights over and access to land",
+      "pdf_page": 167,
+      "pdf_page_end": 168,
+      "printed_page": 153,
+      "printed_page_end": 154,
+      "summary": "Amends section 37 of and Schedule 8 to the Electricity Act 1989: omits section 37(2)(a); adds a procedure where a planning authority objects to an overhead line consent application (Secretary of State considers whether to hold a public inquiry); requires published timetables. Applies to applications made after commencement.",
+      "keywords": [
+        "overhead lines",
+        "section 37 consent",
+        "public inquiry",
+        "timetables",
+        "Schedule 8"
+      ],
+      "relevance": [
+        "grid-connection",
+        "land-access"
+      ],
+      "amends": [
+        "Electricity Act 1989"
+      ],
+      "commencement": "Two months after passing (s.185(4)(t)), except subsection (2), which follows s.185(1)"
+    },
+    {
+      "section": 137,
+      "title": "Acquisition of wayleaves",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 1,
+      "chapter_title": "Consents and rights over and access to land",
+      "pdf_page": 168,
+      "pdf_page_end": 173,
+      "printed_page": 154,
+      "printed_page_end": 159,
+      "summary": "Amends Schedule 4 to the Electricity Act 1989 on necessary wayleaves: licence holders may give notice to keep lines installed (new paragraph 8A); 'appropriate authority' (Scottish Ministers in Scotland); stalled applications may be treated as withdrawn; ADR to be considered before Tribunal; three months becomes six months; forms and timetables.",
+      "keywords": [
+        "wayleaves",
+        "necessary wayleave",
+        "Schedule 4",
+        "alternative dispute resolution",
+        "timetables"
+      ],
+      "relevance": [
+        "land-access",
+        "grid-connection"
+      ],
+      "amends": [
+        "Electricity Act 1989",
+        "Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 1999"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(u))"
+    },
+    {
+      "section": 138,
+      "title": "Street and road works",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 1,
+      "chapter_title": "Consents and rights over and access to land",
+      "pdf_page": 173,
+      "pdf_page_end": 175,
+      "printed_page": 159,
+      "printed_page_end": 161,
+      "summary": "Amends Schedule 4 paragraphs 1 and 2 to the Electricity Act 1989: licence holders may execute works in streets that are not maintainable highways (roads that are not public roads in Scotland) only to supply adjoining premises; disputed compensation goes to the Tribunal with ADR to be considered first.",
+      "keywords": [
+        "street works",
+        "road works",
+        "private streets",
+        "compensation",
+        "Tribunal"
+      ],
+      "relevance": [
+        "land-access",
+        "grid-connection"
+      ],
+      "amends": [
+        "Electricity Act 1989",
+        "New Roads and Street Works Act 1991"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(u))"
+    },
+    {
+      "section": 139,
+      "title": "Entry on premises for works relating to electric lines or electric plant",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 1,
+      "chapter_title": "Consents and rights over and access to land",
+      "pdf_page": 175,
+      "pdf_page_end": 178,
+      "printed_page": 161,
+      "printed_page_end": 164,
+      "summary": "Replaces Schedule 6 paragraph 9 of the Electricity Act 1989 and inserts paragraph 9A: distributors and transmission licence holders may enter premises to replace, add, repair or alter lines/plant, place new lines/plant where rights are obtained, and upgrade lines within stated voltage and support limits, on 5 or 30 working days' or 3 months' notice.",
+      "keywords": [
+        "entry on premises",
+        "electricity code",
+        "Schedule 6",
+        "upgrading lines",
+        "notice periods",
+        "transmission licence"
+      ],
+      "relevance": [
+        "land-access",
+        "grid-connection"
+      ],
+      "amends": [
+        "Electricity Act 1989"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(u))"
+    },
+    {
+      "section": 140,
+      "title": "Entry on premises for felling and lopping trees etc",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 1,
+      "chapter_title": "Consents and rights over and access to land",
+      "pdf_page": 178,
+      "pdf_page_end": 180,
+      "printed_page": 164,
+      "printed_page_end": 166,
+      "summary": "Omits the tree felling and lopping procedure in Schedule 4 paragraph 9 of the Electricity Act 1989 and inserts paragraph 9B into Schedule 6: relevant licence holders may enter premises to fell or lop trees or cut roots near lines or plant, on 21 days' notice (except emergencies), following good arboricultural practice.",
+      "keywords": [
+        "trees",
+        "felling and lopping",
+        "entry on premises",
+        "21 days notice",
+        "Schedule 6"
+      ],
+      "relevance": [
+        "land-access",
+        "grid-connection"
+      ],
+      "amends": [
+        "Electricity Act 1989"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(u))"
+    },
+    {
+      "section": 141,
+      "title": "Amendments relating to sections 139 and 140",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 1,
+      "chapter_title": "Consents and rights over and access to land",
+      "pdf_page": 180,
+      "pdf_page_end": 181,
+      "printed_page": 166,
+      "printed_page_end": 167,
+      "summary": "Amends paragraph 10 of Schedule 6 to the Electricity Act 1989: on entry under paragraphs 9, 9A or 9B, premises must be left secure, loss minimised and made good or compensated; disputes to the Upper Tribunal or Lands Tribunal for Scotland after considering ADR; notice-form regulations. Amends the Rights of Entry (Gas and Electricity Boards) Act 1954.",
+      "keywords": [
+        "powers of entry",
+        "compensation",
+        "Upper Tribunal",
+        "Lands Tribunal for Scotland",
+        "notice forms"
+      ],
+      "relevance": [
+        "land-access"
+      ],
+      "amends": [
+        "Electricity Act 1989",
+        "Rights of Entry (Gas and Electricity Boards) Act 1954"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(u))"
+    },
+    {
+      "section": 142,
+      "title": "Procedure for exemption from prohibition in relation to transmission",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 2,
+      "chapter_title": "Transmission of electricity and market access",
+      "pdf_page": 181,
+      "pdf_page_end": 183,
+      "printed_page": 167,
+      "printed_page_end": 169,
+      "summary": "Amends section 5 of the Electricity Act 1989 so that exemptions from the transmission licence prohibition (section 4(1)(b)) are granted by Secretary of State direction rather than order, with provision for revocation and variation. Does not apply to orders made, or certain applications made, before commencement.",
+      "keywords": [
+        "transmission licence",
+        "exemption",
+        "direction",
+        "section 5"
+      ],
+      "relevance": [
+        "grid-connection"
+      ],
+      "amends": [
+        "Electricity Act 1989",
+        "Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 1999"
+      ],
+      "commencement": "On the day the Act is passed (s.185(3)(i))"
+    },
+    {
+      "section": 143,
+      "title": "Meaning of “the commissioning period”",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 2,
+      "chapter_title": "Transmission of electricity and market access",
+      "pdf_page": 183,
+      "pdf_page_end": 184,
+      "printed_page": 169,
+      "printed_page_end": 170,
+      "summary": "Amends sections 4, 6F and 6G of the Electricity Act 1989: transmission is permitted before or during 'the commissioning period', defined as 27 months from a start date (tender exercise start notice, or 3 months after a completion notice). Omits section 28 of the Planning and Infrastructure Act 2025.",
+      "keywords": [
+        "commissioning period",
+        "transmission",
+        "tender exercise",
+        "27 months",
+        "offshore transmission"
+      ],
+      "relevance": [
+        "grid-connection"
+      ],
+      "amends": [
+        "Electricity Act 1989",
+        "Planning and Infrastructure Act 2025"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(v))"
+    },
+    {
+      "section": 144,
+      "title": "Offshore renewable energy installations: charging of fees by Scottish Ministers",
+      "part": 7,
+      "part_title": "Electricity Network Infrastructure",
+      "chapter": 2,
+      "chapter_title": "Transmission of electricity and market access",
+      "pdf_page": 184,
+      "pdf_page_end": 185,
+      "printed_page": 170,
+      "printed_page_end": 171,
+      "summary": "Under the heading 'Offshore renewable energy installations: charging of fees by Scottish Ministers', inserts paragraph (zb) into the substituted subsection (7A) in section 188(12) of the Energy Act 2004 (energy functions of Scottish Ministers), adding sections 95 and 96, and Chapter 3 of Part 2, of that Act.",
+      "keywords": [
+        "offshore renewable energy installations",
+        "fees",
+        "Scottish Ministers"
+      ],
+      "relevance": [
+        "REPD"
+      ],
+      "amends": [
+        "Energy Act 2004"
+      ],
+      "commencement": "On the day the Act is passed (s.185(3)(j))"
+    },
+    {
+      "section": 145,
+      "title": "Extension of energy smart mandate to battery energy storage systems",
+      "part": 8,
+      "part_title": "Energy System Flexibility and Visibility",
+      "chapter": 1,
+      "chapter_title": "Smart energy mandate",
+      "pdf_page": 185,
+      "pdf_page_end": 185,
+      "printed_page": 171,
+      "printed_page_end": 171,
+      "summary": "Amends section 240(3)(b) of the Energy Act 2023 (energy smart regulations) to add 'battery energy storage systems' to the descriptions of appliances to which energy smart regulations may apply.",
+      "keywords": [
+        "energy smart regulations",
+        "battery energy storage systems",
+        "smart mandate"
+      ],
+      "relevance": [
+        "storage"
+      ],
+      "amends": [
+        "Energy Act 2023"
+      ],
+      "commencement": "Two months after the Act is passed (s.185(4)(w))"
+    },
+    {
+      "section": 146,
+      "title": "Exemptions from supply-based charges",
+      "part": 8,
+      "part_title": "Energy System Flexibility and Visibility",
+      "chapter": 2,
+      "chapter_title": "Supply-based charges",
+      "pdf_page": 185,
+      "pdf_page_end": 186,
+      "printed_page": 171,
+      "printed_page_end": 172,
+      "summary": "Enables regulations so that electricity suppliers do not pay, or are reimbursed, specified supply-based charges (including renewables obligation, feed-in tariffs, section 6 of the Energy Act 2013 on low carbon generation, electricity capacity regulations) on 'exempt electricity', for encouraging more efficient and flexible use of electricity.",
+      "keywords": [
+        "supply-based charges",
+        "exempt electricity",
+        "flexibility",
+        "renewables obligation",
+        "feed-in tariffs"
+      ],
+      "relevance": [
+        "storage",
+        "REPD"
+      ],
+      "amends": [],
+      "commencement": "By commencement regulations (s.185(1)), subject to s.185(3)(s) so far as the provision confers a regulation-making power"
+    },
+    {
+      "section": 147,
+      "title": "Further provision about regulations under section 146",
+      "part": 8,
+      "part_title": "Energy System Flexibility and Visibility",
+      "chapter": 2,
+      "chapter_title": "Supply-based charges",
+      "pdf_page": 186,
+      "pdf_page_end": 188,
+      "printed_page": 172,
+      "printed_page_end": 174,
+      "summary": "Further provision for section 146 regulations: determining exempt electricity and reimbursement, distributing the benefit (including via a fund), information requirements, enforcement, and conferring functions on suppliers, GEMA and the Independent System Operator and Planner.",
+      "keywords": [
+        "supply-based charges",
+        "information requirements",
+        "ISOP",
+        "GEMA"
+      ],
+      "relevance": [
+        "storage",
+        "data"
+      ],
+      "amends": [],
+      "commencement": "By commencement regulations (s.185(1)), subject to s.185(3)(s) so far as the provision confers a regulation-making power"
+    },
+    {
+      "section": 149,
+      "title": "Asset visibility regulations",
+      "part": 8,
+      "part_title": "Energy System Flexibility and Visibility",
+      "chapter": 3,
+      "chapter_title": "Asset visibility",
+      "pdf_page": 189,
+      "pdf_page_end": 190,
+      "printed_page": 175,
+      "printed_page_end": 176,
+      "summary": "Enables asset visibility regulations requiring installers of specified distributed energy assets (devices capable of generating, storing or consuming electricity connected via a distribution system) to provide information about the asset to the electricity distributor, with provision on information, timing, form and exceptions.",
+      "keywords": [
+        "asset visibility",
+        "distributed energy asset",
+        "electricity distributor",
+        "storage",
+        "information"
+      ],
+      "relevance": [
+        "data",
+        "storage",
+        "grid-connection"
+      ],
+      "amends": [],
+      "commencement": "On the day the Act is passed (s.185(3)(l))"
+    },
+    {
+      "section": 150,
+      "title": "Asset visibility regulations: compliance and enforcement",
+      "part": 8,
+      "part_title": "Energy System Flexibility and Visibility",
+      "chapter": 3,
+      "chapter_title": "Asset visibility",
+      "pdf_page": 190,
+      "pdf_page_end": 191,
+      "printed_page": 176,
+      "printed_page_end": 177,
+      "summary": "Asset visibility regulations may provide for monitoring and enforcement through enforcement authorities with powers to require and audit information, issue compliance notices and impose monetary penalties (maximum stated), information sharing, disputes, and a cost-recovery levy on electricity distributors.",
+      "keywords": [
+        "asset visibility",
+        "enforcement",
+        "penalties",
+        "information sharing",
+        "levy"
+      ],
+      "relevance": [
+        "data",
+        "storage"
+      ],
+      "amends": [],
+      "commencement": "On the day the Act is passed (s.185(3)(l))"
+    }
+  ],
+  "related_case": "case/ia6.json (comparisons for clauses 136-140)",
+  "application_limits": "The Bill text supplies no authority for any works, payments or rights until enacted and commenced. Check the enacted text, commencement regulations, territory and exceptions before applying any provision."
+}
